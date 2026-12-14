@@ -1,0 +1,68 @@
+[
+  {
+    "university_id": "rnu_fergana",
+    "priority": 1,
+    "is_default": true,
+    "short_code": "RNU",
+    "name_uz": "Riga Nordic University (RNU) — Farg'ona filiali",
+    "name_en": "Riga Nordic University (RNU) — Fergana Branch",
+    "city_uz": "Farg'ona",
+    "address_uz": "Farg'ona shahri, Al-Farg'ona ko'chasi, 48-uy",
+    "website": "https://rnu.uz/",
+    "parent_website": "https://rnu.lv/en/",
+    "email": "info@rnu.uz",
+    "phones": [
+      "+998 73 240 01 14",
+      "+998 94 204 84 54",
+      "+998 98 576 77 67",
+      "+998 90 832 03 08"
+    ],
+    "note_uz": "Latviyaning Riga Nordic University (sobiq ISMA) universitetining Farg'onadagi rasmiy filiali (2018-yildan faoliyat yuritadi).",
+    "source_url": "https://rnu.uz/contacts/",
+    "source_type": "official_university_page",
+    "date_captured": "2026-12-14"
+  },
+  {
+    "university_id": "fersu",
+    "priority": 2,
+    "is_default": false,
+    "short_code": "FarDU",
+    "name_uz": "Farg'ona davlat universiteti (FarDU)",
+    "name_en": "Fergana State University (FerSU)",
+    "city_uz": "Farg'ona",
+    "address_uz": "150100, Farg'ona shahri, Murabbiylar ko'chasi, 19-uy",
+    "website": "https://fdu.uz/",
+    "parent_website": null,
+    "email": "fardu_info@umail.uz",
+    "phones": [
+      "+998 73 244 44 10",
+      "+998 73 244 44 87",
+      "+998 73 244 29 71"
+    ],
+    "note_uz": "Farg'ona viloyatidagi yetakchi klassik davlat universiteti (HEMIS o'quv tizimi va Unilibrary resurslari bilan).",
+    "source_url": "https://fdu.uz/uz/pages/universitet-rahbariyati",
+    "source_type": "official_university_page",
+    "date_captured": "2026-12-14"
+  },
+  {
+    "university_id": "fstu",
+    "priority": 3,
+    "is_default": false,
+    "short_code": "FDTU",
+    "name_uz": "Farg'ona davlat texnika universiteti (FDTU)",
+    "name_en": "Fergana State Technical University (FSTU)",
+    "city_uz": "Farg'ona",
+    "address_uz": "150100, Farg'ona shahri, Farg'ona ko'chasi, 86-uy",
+    "website": "https://fstu.uz/",
+    "parent_website": null,
+    "email": "info@fstu.uz",
+    "phones": [
+      "+998 73 241 12 06",
+      "+998 95 400 00 86"
+    ],
+    "note_uz": "2025-yilda Farg'ona politexnika instituti va TATU Farg'ona filiali negizida qayta tashkil etilgan muhandislik va IT universiteti.",
+    "source_url": "https://fstu.uz/",
+    "source_type": "official_university_page",
+    "date_captured": "2026-12-14"
+  }
+]

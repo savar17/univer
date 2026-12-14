@@ -1,0 +1,533 @@
+[
+  {
+    "instruction_id": "inst_rnu_admission",
+    "university_id": "rnu_fergana",
+    "situation_id": "admission",
+    "is_general": false,
+    "title_uz": "RNU Farg'ona filialiga onlayn hujjat topshirish va qabul bosqichlari",
+    "summary_uz": "Riga Nordic University Farg'ona filialida bakalavriat dasturlariga (Axborot tizimlari, Biznes boshqaruvi, Turizm, Psixologiya) qabul onlayn anketa va suhbat asosida amalga oshiriladi.",
+    "steps_uz": [
+      "rnu.uz/programmes/ sahifasidan o'zingizga mos ta'lim yo'nalishini tanlang (masalan, Information Systems yoki Business Administration).",
+      "rnu.uz/admission-form/ sahifasida onlayn qabul anketasini to'ldiring va shaxsiy elektron pochta manzilingizni to'g'ri kiriting.",
+      "Elektron pochtangizga kelgan tasdiqlash xatini tekshiring hamda talab qilingan hujjatlar nusxalarini tayyorlang.",
+      "Ro'yxatdan o'tish to'lovini amalga oshiring va belgilangan vaqtda onlayn suhbatdan o'ting.",
+      "Suhbat natijasi ijobiy chiqqach, o'qish shartnomasini imzolang, kontrakt to'lovini bajaring va rasmiy taklifnomani (enrollment confirmation) oling."
+    ],
+    "source_ids": ["src_rnu_admission_form", "src_rnu_programmes", "src_rnu_about"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_tuition",
+    "university_id": "rnu_fergana",
+    "situation_id": "tuition_contract",
+    "is_general": false,
+    "title_uz": "RNU Farg'ona filialida o'qish shartnomasi va kontrakt to'lovi",
+    "summary_uz": "Farg'ona filialida ta'lim shartnoma asosida olib boriladi; aniq joriy summa va hisob raqamlari Farg'ona filiali ma'muriyati orqali tasdiqlanadi.",
+    "steps_uz": [
+      "Shartnomani rasmiylashtirish yoki joriy o'quv yili kontrakt miqdorini aniqlash uchun Farg'ona filiali qabul va moliya bo'limiga (info@rnu.uz yoki +998 73 240 01 14) murojaat qiling.",
+      "Shartnomangizdagi Study Agreement raqamini (masalan, 26-XXXX) va to'lov muddatlarini tekshiring.",
+      "RNU bosh universitetining umumiy tarif va moliya qoidalari bilan rnu.lv/en/admission/tuition-fees/ sahifasida tanishing.",
+      "To'lovni amalga oshirgach, kvitansiya nusxasini Farg'ona filiali ma'muriyatiga topshiring yoki rasmiy elektron pochtaga yuboring."
+    ],
+    "source_ids": ["src_rnu_contacts", "src_rnu_lv_tuition"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_schedule",
+    "university_id": "rnu_fergana",
+    "situation_id": "schedule_portal",
+    "is_general": false,
+    "title_uz": "RNU talaba portali, o'quv semestrlari va yangiliklarni kuzatish",
+    "summary_uz": "RNU o'quv yili kuzgi (sentabr-yanvar) va bahorgi (fevral-iyun) semestrlarga bo'linadi; talabalar resurslari For Students bo'limida va filial yangiliklarida e'lon qilinadi.",
+    "steps_uz": [
+      "rnu.lv/en/for-students/ sahifasiga kirib, talaba portali (Student Portal) va o'quv jarayoniga oid bo'limlarni oching.",
+      "Farg'ona filialiga oid tezkor e'lonlar, akademik tadbirlar va o'zgarishlarni rnu.uz/news/ sahifasida kuzatib boring.",
+      "Agar shaxsiy login yoki parol bilan kirishda muammo yuzaga kelsa, talaba shartnoma raqamingiz bilan Farg'ona filiali o'quv bo'limiga murojaat qiling."
+    ],
+    "source_ids": ["src_rnu_lv_for_students", "src_rnu_news"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_certificates",
+    "university_id": "rnu_fergana",
+    "situation_id": "certificates",
+    "is_general": false,
+    "title_uz": "RNU Farg'ona filialidan talabalik ma'lumotnomasi va transkript olish",
+    "summary_uz": "O'qish joyidan rasmiy ma'lumotnoma, baholar ko'chirmasi va xalqaro diplomga oid tasdiqlovchi hujjatlar Farg'ona filiali ma'muriyati orqali rasmiylashtiriladi.",
+    "steps_uz": [
+      "Farg'ona filiali (Al-Farg'ona ko'chasi, 48-uy) ma'muriyatiga shaxsan murojaat qiling yoki info@rnu.uz elektron pochtasiga rasmiy so'rov yuboring.",
+      "So'rovda to'liq ism-familiyangiz, ta'lim dasturingiz, Study Agreement raqamingiz va ma'lumotnoma qayerga taqdim etilishini (til: o'zbek/ingliz/rus) ko'rsating.",
+      "Talaba portalidagi holatingiz va qarzdorlik yo'qligini rnu.lv/en/for-students/ yo'riqnomasi asosida oldindan tekshiring.",
+      "Tayyor rasmiy hujjatni filial ofisidan pasport yoki talabalik guvohnomasi bilan qabul qilib oling."
+    ],
+    "source_ids": ["src_rnu_contacts", "src_rnu_lv_branches", "src_rnu_lv_for_students"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_exams",
+    "university_id": "rnu_fergana",
+    "situation_id": "exam_retakes",
+    "is_general": false,
+    "title_uz": "RNU imtihon qoidalari, qayta topshirish va akademik etika",
+    "summary_uz": "Imtihon jarayonlari, baholash va intizomiy masalalar RNUning rasmiy me'yoriy hujjatlari (Code of Academic Ethics va Regulations on Academic Honesty) asosida tartibga solinadi.",
+    "steps_uz": [
+      "rnu.lv/en/documents/ sahifasidan o'quv jarayoni va akademik halollik qoidalari bilan tanishing.",
+      "Sessiya muddatlari va qayta topshirish jadvalini rnu.lv/en/for-students/ portali hamda Farg'ona filiali o'quv bo'limi orqali aniqlang.",
+      "Bahodan norozilik yoki qayta topshirish bo'yicha rasmiy arizani belgilangan muddat ichida dastur direktori yoki filial ma'muriyatiga topshiring."
+    ],
+    "source_ids": ["src_rnu_lv_documents", "src_rnu_lv_for_students"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_mobility",
+    "university_id": "rnu_fergana",
+    "situation_id": "transfer_mobility",
+    "is_general": false,
+    "title_uz": "RNU Erasmus+ xalqaro mobillik va dastur doirasida almashinuv",
+    "summary_uz": "RNU talabalari Yevropa hamkor universitetlarida Erasmus+ o'qish yoki amaliyot mobilligida (har bir bosqichda 12 oygacha) qatnashish imkoniyatiga ega.",
+    "steps_uz": [
+      "rnu.lv/en/erasmus/ sahifasidan joriy Erasmus+ talablari, dastur turlari va ariza muddatlarini tekshiring (kuzgi va bahorgi semestr muddatlari farq qiladi).",
+      "rnu.uz/programmes/ sahifasidagi o'quv rejangiz bilan tanlagan hamkor universitet fanlarining mosligini ko'rib chiqing.",
+      "Akademik maslahat va nomzodlik arizasi uchun RNU Erasmus+ koordinatori (erasmus@rnu.lv) hamda Farg'ona filiali ofisi bilan bog'laning.",
+      "Akademik ta'til yoki yo'nalish almashtirish zarur bo'lsa, Farg'ona filiali ma'muriyatiga yozma ariza taqdim eting."
+    ],
+    "source_ids": ["src_rnu_lv_erasmus", "src_rnu_programmes"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_scholarships",
+    "university_id": "rnu_fergana",
+    "situation_id": "scholarships",
+    "is_general": false,
+    "title_uz": "RNU grantlari, Erasmus+ moliyaviy yordami va e'lon qilingan chegirmalar",
+    "summary_uz": "RNUda xalqaro mobillik grantlari (Erasmus+) va filial doirasidagi maxsus tashabbuslar rasmiy yangiliklar hamda moliya sahifalarida e'lon qilinadi.",
+    "steps_uz": [
+      "Xalqaro o'qish yoki amaliyot grantlari bo'yicha shartlarni rnu.lv/en/erasmus/ sahifasida tekshiring.",
+      "To'lov shartlari va mumkin bo'lgan imtiyozlar haqida rnu.lv/en/admission/tuition-fees/ hamda rnu.uz/news/ e'lonlarini kuzatib boring.",
+      "Farg'ona filialida joriy semestr uchun amalda bo'lgan chegirma yoki grant dasturlari mavjudligini filial ma'muriyatidan (info@rnu.uz) rasman aniqlang."
+    ],
+    "source_ids": ["src_rnu_lv_erasmus", "src_rnu_lv_tuition", "src_rnu_news"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_library",
+    "university_id": "rnu_fergana",
+    "situation_id": "library_thesis",
+    "is_general": false,
+    "title_uz": "RNU kutubxonasi, akademik halollik va bitiruv malakaviy ishi",
+    "summary_uz": "Bitiruv ishi (Information Systems 42484 va boshqa dasturlar) RNU kutubxona resurslari hamda Code of Academic Ethics qoidalariga qat'iy rioya qilgan holda bajariladi.",
+    "steps_uz": [
+      "Ilmiy adabiyotlar va elektron ma'lumotlar bazalaridan foydalanish uchun rnu.lv/en/library/ sahifasidagi kutubxona ko'rsatmalaridan foydalaning.",
+      "rnu.lv/en/documents/ sahifasidan akademik halollik (Regulations on Academic Honesty) va iqtibos keltirish talablari bilan tanishing.",
+      "Bitiruv malakaviy ishi mavzusi arizasini (Annex I) ilmiy rahbar va dastur direktori tasdig'idan o'tkazing.",
+      "Ishni himoyaga topshirishdan avval barcha manbalar, jadvallar va kod repozitoriysi talablariga muvofiqligini tekshiring."
+    ],
+    "source_ids": ["src_rnu_lv_library", "src_rnu_lv_documents"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_rnu_contacts",
+    "university_id": "rnu_fergana",
+    "situation_id": "official_contacts",
+    "is_general": false,
+    "title_uz": "RNU Farg'ona filiali rasmiy manzili va aloqa kanallari",
+    "summary_uz": "RNU Farg'ona filiali Farg'ona shahrida joylashgan bo'lib, rasmiy telefonlar, elektron pochta va bosh universitet vakolatxona aloqalari orqali xizmat ko'rsatadi.",
+    "steps_uz": [
+      "Farg'ona filiali manzili: Farg'ona shahri, Al-Farg'ona ko'chasi, 48-uy.",
+      "Telefon orqali bog'lanish: +998 73 240 01 14, +998 94 204 84 54, +998 98 576 77 67 yoki +998 90 832 03 08.",
+      "Elektron pochta orqali rasmiy murojaat: info@rnu.uz.",
+      "Riga bosh ofisi va filiallar haqidagi ma'lumotlarni rnu.uz/contacts/ va rnu.lv/en/branches/ sahifalaridan tekshiring."
+    ],
+    "source_ids": ["src_rnu_contacts", "src_rnu_lv_branches", "src_rnu_home"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fersu_admission",
+    "university_id": "fersu",
+    "situation_id": "admission",
+    "is_general": false,
+    "title_uz": "Farg'ona davlat universitetiga (FarDU) qabul va yo'nalishlar",
+    "summary_uz": "FarDUda bakalavriat va magistratura yo'nalishlari hamda joriy yil qabul jarayoni rasmiy qabul sahifalarida e'lon qilinadi.",
+    "steps_uz": [
+      "fdu.uz/uz/pages/qabul-2026 sahifasida joriy qabul kvotalari, muddatlar va e'lonlar bilan tanishing.",
+      "Ta'lim yo'nalishlarini bosqichga qarab fdu.uz/uz/pages/bakalavriat yoki fdu.uz/uz/pages/magistratura sahifalaridan tekshiring.",
+      "Davlat qabul platformasi orqali ro'yxatdan o'ting va zarur savollar bo'yicha FarDU call-markaziga (+998 73 244 44 10) bog'laning."
+    ],
+    "source_ids": ["src_fdu_qabul", "src_fdu_bakalavriat", "src_fdu_magistratura"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fersu_tuition",
+    "university_id": "fersu",
+    "situation_id": "tuition_contract",
+    "is_general": false,
+    "title_uz": "FarDU to'lov-kontrakt rekvizitlari va moliya bo'limi",
+    "summary_uz": "To'lov-kontrakt shartnomalari bo'yicha rasmiy bank rekvizitlari fdu.uz saytining Rekvizitlar sahifasida joylashtirilgan.",
+    "steps_uz": [
+      "fdu.uz/uz/pages/rekvizitlar sahifasidan universitetning amaldagi rasmiy bank rekvizitlarini tekshiring.",
+      "Shartnomangizni fakultet dekanati yoki Oliy ta'lim vazirligining kontrakt tizimi / HEMIS shaxsiy kabinetingiz orqali oling.",
+      "To'lovda talaba F.I.Sh., fakultet va shartnoma raqamini to'g'ri ko'rsating hamda chekni saqlab qo'ying."
+    ],
+    "source_ids": ["src_fdu_rekvizitlar"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fersu_schedule",
+    "university_id": "fersu",
+    "situation_id": "schedule_portal",
+    "is_general": false,
+    "title_uz": "FarDU HEMIS va LMS o'quv tizimlariga kirish",
+    "summary_uz": "FarDU talabalari dars jadvali, baholar, davomat va o'quv materiallarini universitetning HEMIS / LMS platformalari orqali Talaba ID yordamida kuzatadi.",
+    "steps_uz": [
+      "fdu.uz bosh sahifasidagi elektron ta'lim / HEMIS havolasini oching.",
+      "Universitet tomonidan berilgan Talaba ID raqamingiz va parolingiz bilan tizimga kiring.",
+      "Dars jadvali, fan resurslari va davomat ko'rsatkichlarini shaxsiy kabinet menyusidan tekshiring; kirishda muammo bo'lsa fakultet tyutori yoki IT bo'limiga murojaat qiling."
+    ],
+    "source_ids": ["src_fdu_home", "src_fdu_bakalavriat"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fersu_certificates",
+    "university_id": "fersu",
+    "situation_id": "certificates",
+    "is_general": false,
+    "title_uz": "FarDU fakultet dekanatlari va rahbariyat orqali ma'lumotnoma olish",
+    "summary_uz": "O'qish joyidan ma'lumotnoma va akademik hujjatlar HEMIS kabineti hamda tegishli fakultet dekanati orqali rasmiylashtiriladi.",
+    "steps_uz": [
+      "fdu.uz/uz/pages/fakultetlar sahifasidan o'z fakultetingiz bo'limini aniqlang.",
+      "Elektron ma'lumotnoma mavjud bo'lsa HEMIS kabinetidan yuklab oling; muhrli asl nusxa kerak bo'lsa fakultet dekanatiga murojaat qiling.",
+      "Qo'shimcha ma'muriy murojaatlar uchun fdu.uz/uz/pages/universitet-rahbariyati sahifasidagi qabul jadvalidan foydalaning."
+    ],
+    "source_ids": ["src_fdu_fakultetlar", "src_fdu_rahbariyat"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fersu_dormitory",
+    "university_id": "fersu",
+    "situation_id": "dormitory",
+    "is_general": false,
+    "title_uz": "FarDU talabalar turar joyi (yotoqxona) bo'yicha murojaat",
+    "summary_uz": "FarDUda yotoqxona bilan ta'minlash davlat yagona yotoqxona tizimi va universitetning ijtimoiy masalalar bo'limi orqali muvofiqlashtiriladi.",
+    "steps_uz": [
+      "fdu.uz rasmiy sahifasidagi talabalar turar joyiga oid joriy e'lonlarni tekshiring.",
+      "Yotoqxonaga joylashish uchun davlat xizmatlari / yagona yotoqxona platformasi orqali elektron ariza topshiring.",
+      "Navbat va joylashish hujjatlari bo'yicha savollar bilan fakultet tyutoringiz yoki FarDU call-markaziga (+998 73 244 44 10) bog'laning."
+    ],
+    "source_ids": ["src_fdu_home"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fersu_library",
+    "university_id": "fersu",
+    "situation_id": "library_thesis",
+    "is_general": false,
+    "title_uz": "FarDU Unilibrary elektron kutubxonasi va ilmiy resurslar",
+    "summary_uz": "FarDU talabalari o'quv adabiyotlari va bitiruv malakaviy ishi uchun manbalarni Unilibrary tizimi orqali topishi mumkin.",
+    "steps_uz": [
+      "fdu.uz/uz/pages/unilibrary sahifasiga o'ting va elektron kutubxona bo'limini oching.",
+      "Fan, muallif yoki kalit so'z bo'yicha darsliklar va ilmiy maqolalarni qidiring.",
+      "Bitiruv malakaviy ishi rasmiylashtirish talablarini kafedrangizdan oling va foydalanilgan barcha manbalarni adabiyotlar ro'yxatida aniq ko'rsating."
+    ],
+    "source_ids": ["src_fdu_unilibrary"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fersu_contacts",
+    "university_id": "fersu",
+    "situation_id": "official_contacts",
+    "is_general": false,
+    "title_uz": "FarDU rasmiy aloqa ma'lumotlari va yagona call-markaz",
+    "summary_uz": "Farg'ona davlat universiteti Farg'ona shahri, Murabbiylar ko'chasi, 19-uyda joylashgan va yagona call-markaz orqali murojaatlarni qabul qiladi.",
+    "steps_uz": [
+      "Manzil: 150100, Farg'ona shahri, Murabbiylar ko'chasi, 19-uy.",
+      "Call-markaz telefon raqamlari: +998 73 244 44 10, +998 73 244 44 87, +998 73 244 29 71.",
+      "Rasmiy elektron pochta: fardu_info@umail.uz.",
+      "Rahbariyat va fakultetlar ro'yxatini fdu.uz/uz/pages/universitet-rahbariyati hamda fdu.uz/uz/pages/fakultetlar sahifalaridan tekshiring."
+    ],
+    "source_ids": ["src_fdu_rahbariyat", "src_fdu_fakultetlar", "src_fdu_home"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fstu_admission",
+    "university_id": "fstu",
+    "situation_id": "admission",
+    "is_general": false,
+    "title_uz": "Farg'ona davlat texnika universitetiga (FDTU) qabul va bakalavr yo'nalishlari",
+    "summary_uz": "FDTU muhandislik, energetika, arxitektura, axborot texnologiyalari va sun'iy intellekt yo'nalishlari bo'yicha mutaxassislar tayyorlaydi.",
+    "steps_uz": [
+      "fstu.uz/uz/menu/bakalavr-bosqichi-yonalishlari sahifasida mavjud bakalavriat yo'nalishlari bilan tanishing.",
+      "Qabul muddatlari va davlat imtihon shartlari bo'yicha fstu.uz bosh sahifasidagi Qabul e'lonlarini tekshiring.",
+      "Qo'shimcha ma'lumot uchun universitet qabul komissiyasiga (+998 73 241 12 06 yoki info@fstu.uz) murojaat qiling."
+    ],
+    "source_ids": ["src_fstu_bakalavr"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fstu_schedule",
+    "university_id": "fstu",
+    "situation_id": "schedule_portal",
+    "is_general": false,
+    "title_uz": "FDTU masofaviy ta'lim (LMS) va Raqamli universitet (HEMIS) portallari",
+    "summary_uz": "FDTUda o'quv jarayoni va dars materiallari uchun raqamli.fstu.uz (HEMIS) hamda lms.fstu.uz rasmiy platformalari faoliyat yuritadi.",
+    "steps_uz": [
+      "Dars jadvali, baholar va davomatni ko'rish uchun raqamli.fstu.uz (Raqamli universitet / HEMIS) sahifasiga kiring.",
+      "Fanlar bo'yicha masofaviy ta'lim materiallari va topshiriqlar uchun lms.fstu.uz platformasidan foydalaning.",
+      "Login yoki parol tiklash kerak bo'lsa, fakultetingiz dekanati yoki universitet raqamli ta'lim texnologiyalari markaziga murojaat qiling."
+    ],
+    "source_ids": ["src_fstu_raqamli", "src_fstu_lms"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fstu_certificates",
+    "university_id": "fstu",
+    "situation_id": "certificates",
+    "is_general": false,
+    "title_uz": "FDTU raqamli tizimi va fakultetlar orqali talabalik ma'lumotnomasi olish",
+    "summary_uz": "FDTU talabalari elektron ma'lumotnomalarni raqamli.fstu.uz orqali, rasmiy muhrli hujjatlarni esa tegishli fakultet dekanati orqali olishi mumkin.",
+    "steps_uz": [
+      "raqamli.fstu.uz shaxsiy kabinetingizdagi elektron hujjatlar bo'limini tekshiring.",
+      "fstu.uz/uz/menu/fakultetlar sahifasidan o'z fakultetingiz bo'limini aniqlang va dekanatga murojaat qiling.",
+      "Pasport nusxasi va talabalik ma'lumotlaringizni tayyorlab boring."
+    ],
+    "source_ids": ["src_fstu_raqamli", "src_fstu_fakultetlar"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fstu_dormitory",
+    "university_id": "fstu",
+    "situation_id": "dormitory",
+    "is_general": false,
+    "title_uz": "FDTU talabalar turar joyiga (yotoqxona) elektron ariza topshirish",
+    "summary_uz": "FDTU rasmiy veb-saytida talabalar turar joyi uchun interaktiv ariza berish xizmati yo'lga qo'yilgan.",
+    "steps_uz": [
+      "fstu.uz bosh sahifasidagi Interaktiv xizmatlar bo'limidan Talabalar turar joyi uchun ariza berish xizmatini oching.",
+      "Talabalik ma'lumotlaringiz va aloqa raqamingizni to'g'ri to'ldirib arizani yuboring.",
+      "Ariza holati va joylashish sanasini fakultet tyutori yoki +998 73 241 12 06 raqami orqali aniqlang."
+    ],
+    "source_ids": ["src_fstu_home"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fstu_library",
+    "university_id": "fstu",
+    "situation_id": "library_thesis",
+    "is_general": false,
+    "title_uz": "FDTU axborot-resurs markazi (kutubxona) xizmatlari",
+    "summary_uz": "FDTU kutubxona xizmatlari va o'quv adabiyotlari haqidagi rasmiy ma'lumotlar fstu.uz/uz/menu/kutubxona sahifasida joylashgan.",
+    "steps_uz": [
+      "fstu.uz/uz/menu/kutubxona sahifasidan kutubxonaga a'zo bo'lish va elektron katalogdan foydalanish tartibi bilan tanishing.",
+      "Muhandislik, IT va ilmiy adabiyotlarni o'quv zali yoki elektron resurslar orqali oling.",
+      "Bitiruv malakaviy ishi bo'yicha kafedra uslubiy ko'rsatmalarini ilmiy rahbaringizdan aniqlang."
+    ],
+    "source_ids": ["src_fstu_kutubxona"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "inst_fstu_contacts",
+    "university_id": "fstu",
+    "situation_id": "official_contacts",
+    "is_general": false,
+    "title_uz": "FDTU rasmiy manzili, telefon raqamlari va fakultetlar",
+    "summary_uz": "Farg'ona davlat texnika universiteti Farg'ona shahri, Farg'ona ko'chasi, 86-uyda joylashgan.",
+    "steps_uz": [
+      "Manzil: 150100, Farg'ona shahri, Farg'ona ko'chasi, 86-uy.",
+      "Telefon raqamlari: +998 73 241 12 06 va +998 95 400 00 86.",
+      "Rasmiy elektron pochta: info@fstu.uz.",
+      "Fakultetlar ro'yxati uchun fstu.uz/uz/menu/fakultetlar sahifasiga va umumiy ma'lumotlar uchun fstu.uz bosh sahifasiga o'ting."
+    ],
+    "source_ids": ["src_fstu_home", "src_fstu_fakultetlar"],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_admission",
+    "university_id": null,
+    "situation_id": "admission",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: OTMga qabulga tayyorgarlik",
+    "summary_uz": "Har qanday universitetga hujjat topshirishda pasport/ID-karta, diplom yoki attestat nusxasi hamda rasmiy muddatlarni oldindan tayyorlab qo'yish lozim.",
+    "steps_uz": [
+      "Faqat universitetning rasmiy veb-sayti yoki davlat qabul portali orqali ariza topshiring; norasmiy vositachilarga hujjat bermang.",
+      "Pasport/ID-karta, maktab attestati yoki kollej/litsey diplomi hamda 3x4 rasmning elektron skan nusxalarini tayyorlang.",
+      "Ariza topshirilganidan keyin tasdiqlash raqami yoki elektron pochta xabarini saqlab qo'ying."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, aniq hujjatlar ro'yxati va muddatlar uchun tanlangan universitetning rasmiy qabul bo'limiga murojaat qiling.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_tuition",
+    "university_id": null,
+    "situation_id": "tuition_contract",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: To'lov-kontrakt to'lashda xavfsizlik qoidalari",
+    "summary_uz": "Kontrakt to'lovini amalga oshirishdan oldin shartnoma raqami va universitetning rasmiy bank hisob raqamini qayta tekshirish zarur.",
+    "steps_uz": [
+      "Bank rekvizitlarini faqat universitetning rasmiy sayti yoki shartnoma nusxasidan oling.",
+      "To'lov tavsifida talabaning to'liq F.I.Sh., yo'nalishi va shartnoma raqamini aniq yozing.",
+      "To'lov chekining qog'oz va elektron nusxasini o'quv yili oxirigacha saqlang."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, aniq kontrakt miqdori va muddatlar uchun universitet moliya bo'limi yoki shartnomangizga qarang.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_schedule",
+    "university_id": null,
+    "situation_id": "schedule_portal",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: Elektron ta'lim tizimlaridan xavfsiz foydalanish",
+    "summary_uz": "Talaba portallari (HEMIS, LMS, Moodle) shaxsiy akademik ma'lumotlarni saqlaydi, shuning uchun login va parolni himoya qilish muhim.",
+    "steps_uz": [
+      "Portal manzilining rasmiy universitet domeniga tegishli ekanini (https://) tekshiring.",
+      "Parolingizni uchinchi shaxslarga bermang va kompyuter xonalarida ishni tugatgach tizimdan chiqing.",
+      "Dars jadvalidagi o'zgarishlarni haftaning boshida muntazam tekshirib boring."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, tizimga kirishdagi texnik muammolar bo'yicha universitetingiz IT bo'limiga murojaat qiling.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_certificates",
+    "university_id": null,
+    "situation_id": "certificates",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: O'qish joyidan ma'lumotnoma so'rash tartibi",
+    "summary_uz": "Ma'lumotnoma yoki transkript tayyorlash bir necha ish kunini olishi mumkin, shuning uchun so'rovni oldindan topshirish tavsiya etiladi.",
+    "steps_uz": [
+      "Ma'lumotnoma qaysi tashkilotga va qaysi tilda kerakligini oldindan aniqlang.",
+      "Fakultet dekanati yoki talabalar bo'limiga pasport/talabalik guvohnomasi bilan murojaat qiling.",
+      "Hujjatni olganda ism-familiya, kurs va muhr/QR-kod to'g'riligini joyida tekshiring."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, aniq berish muddati uchun o'z universitetingiz dekanatiga murojaat qiling.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_exam_retakes",
+    "university_id": null,
+    "situation_id": "exam_retakes",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: Imtihonni qayta topshirish va apellyatsiya tartibi",
+    "summary_uz": "Kredit-modul tizimida akademik qarzdorlik va baho bo'yicha apellyatsiya qat'iy muddatlar doirasida ko'rib chiqiladi.",
+    "steps_uz": [
+      "Baho e'lon qilinganidan so'ng darhol natijani tekshiring; apellyatsiya arizasi odatda qisqa muddat (ko'pincha 24-48 soat) ichida qabul qilinadi.",
+      "Qayta topshirish yoki yozgi/qo'shimcha semestrga yozilish shartlarini fakultet dekanati va fan o'qituvchisidan aniqlang.",
+      "Barcha rasmiy arizalarni yozma yoki elektron portal orqali ro'yxatdan o'tkazing va nusxasini saqlang."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, qayta topshirish soni, to'lovi va muddatlari har bir universitetning ichki nizomi bilan belgilanadi.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_dormitory",
+    "university_id": null,
+    "situation_id": "dormitory",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: Farg'onada talabalar uchun turar joy tanlash",
+    "summary_uz": "Agar tanlangan universitetda alohida talabalar yotoqxonasi yoki onlayn yotoqxona portali mavjud bo'lmasa, talabalar Farg'ona shahrida rasmiy ijara shartnomasi asosida turar joy tanlashi mumkin.",
+    "steps_uz": [
+      "Avvalo universitetingiz talabalar bo'limidan yotoqxona yoki hamkor turar joylar mavjudligini aniqlang.",
+      "Xususiy uy yoki kvartira ijaraga olayotganda uy egasi bilan yozma ijara shartnomasi tuzing va hujjatlarni tekshiring.",
+      "Kampusga jamoat transporti qatnovi, kommunal to'lovlar sharti va xavfsizlikni oldindan baholang."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, universitetning rasmiy yotoqxona sahifasi mavjud bo'lmagan holatlar uchun taqdim etiladi.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_transfer",
+    "university_id": null,
+    "situation_id": "transfer_mobility",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: O'qishni ko'chirish va akademik ta'til rasmiylashtirish",
+    "summary_uz": "O'qishni ko'chirish va akademik ta'til faqat asosli hujjatlar (tibbiy ma'lumotnoma, oilaviy sabablar, akademik transkript) hamda rasmiy muddatlar asosida amalga oshiriladi.",
+    "steps_uz": [
+      "Joriy universitetingizdan rasmiy akademik ma'lumotnoma (transkript) va o'quv rejangizdagi kreditlar ro'yxatini oling.",
+      "O'qishni ko'chirish bo'yicha rasmiy davlat muddatlari yoki qabul qiluvchi universitet talablarini tekshiring.",
+      "Akademik ta'til uchun tasdiqlovchi hujjatlarni ilova qilib rektor/filial direktori nomiga rasmiy ariza topshiring."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, aniq huquqiy tartib va muddatlar uchun Oliy ta'lim vazirligi hamda universitetingiz o'quv bo'limiga murojaat qiling.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_scholarships",
+    "university_id": null,
+    "situation_id": "scholarships",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: Stipendiya va grantlar uchun hujjat tayyorlash",
+    "summary_uz": "Stipendiya, nomdor grantlar yoki ijtimoiy chegirmalar odatda yuqori o'zlashtirish (GPA), ilmiy faollik yoki tasdiqlangan ijtimoiy toifa asosida beriladi.",
+    "steps_uz": [
+      "Semestr yakunida o'rtacha ballingiz (GPA) va fanlardan qarzdorlik yo'qligini tekshiring.",
+      "Ilmiy maqolalar, olimpiada sertifikatlari yoki ijtimoiy himoya hujjatlarini bir papkaga jamlang.",
+      "Tanlov muddatlarini o'tkazib yubormaslik uchun fakultet dekanati va universitet yangiliklar bo'limini kuzatib boring."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, stipendiya turlari va miqdorlari har bir universitetda alohida tartibga solinadi.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_library",
+    "university_id": null,
+    "situation_id": "library_thesis",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: Akademik halollik va ilmiy manbalardan foydalanish",
+    "summary_uz": "Har qanday kurs ishi va bitiruv malakaviy ishida boshqa mualliflarning fikr va ma'lumotlariga aniq havola (citation) berish majburiy.",
+    "steps_uz": [
+      "Ishingiz uchun avvalo universitet kutubxonasi va tasdiqlangan ilmiy bazalardagi so'nggi 5-10 yillik manbalarni tanlang.",
+      "Har bir jadval, rasm va statistik ko'rsatkich ostida aniq manbani ko'rsating.",
+      "Matnni plagiat tekshiruvidan oldin mustaqil qayta o'qib, barcha havolalar adabiyotlar ro'yxatiga mos kelishini tekshiring."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, aniq shrift, hajm va iqtibos uslubi uchun kafedrangizning uslubiy qo'llanmasiga amal qiling.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  },
+  {
+    "instruction_id": "gen_contacts",
+    "university_id": null,
+    "situation_id": "official_contacts",
+    "is_general": true,
+    "title_uz": "Umumiy tavsiya: Universitet bo'limlariga rasmiy murojaat qilish madaniyati",
+    "summary_uz": "Elektron pochta yoki telefon orqali murojaat qilganda talaba identifikatsiya ma'lumotlarini aniq keltirish javob olishni tezlashtiradi.",
+    "steps_uz": [
+      "Murojaatda to'liq ism-familiyangiz, guruhingiz/yo'nalishingiz va talaba ID yoki shartnoma raqamingizni yozing.",
+      "Muammoni qisqa va aniq bayon qiling, zarur bo'lsa hujjat yoki ekran rasmini ilova qiling.",
+      "Faqat universitetning rasmiy domenidagi elektron pochta va telefon raqamlaridan foydalaning."
+    ],
+    "general_disclaimer_uz": "Bu umumiy tavsiya bo'lib, tezkor aloqa uchun tanlangan universitetning rasmiy kontakt sahifasidan foydalaning.",
+    "source_ids": [],
+    "last_verified_at": "2026-12-14",
+    "review_status": "verified"
+  }
+]

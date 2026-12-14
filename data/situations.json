@@ -1,0 +1,92 @@
+[
+  {
+    "situation_id": "admission",
+    "order": 1,
+    "category_code": "ADM",
+    "title_uz": "Qabul va hujjat topshirish",
+    "title_en": "Admission and Document Submission",
+    "summary_uz": "Onlayn ariza topshirish, kerakli hujjatlar ro'yxati, suhbat yoki imtihon bosqichlari.",
+    "keywords_uz": ["qabul", "hujjat", "ariza", "abituriyent", "suhbat", "ro'yxatdan o'tish"]
+  },
+  {
+    "situation_id": "tuition_contract",
+    "order": 2,
+    "category_code": "FIN",
+    "title_uz": "To'lov-shartnoma va to'lov tartibi",
+    "title_en": "Tuition Contract and Payment Procedure",
+    "summary_uz": "O'qish shartnomasini rasmiylashtirish, bank rekvizitlari va to'lov bosqichlari.",
+    "keywords_uz": ["shartnoma", "kontrakt", "to'lov", "rekvizit", "moliya", "bank"]
+  },
+  {
+    "situation_id": "schedule_portal",
+    "order": 3,
+    "category_code": "LMS",
+    "title_uz": "O'quv jadvali va elektron tizimlar (Portal / LMS / HEMIS)",
+    "title_en": "Class Schedule and Student Portal Access",
+    "summary_uz": "Talaba shaxsiy kabineti, dars jadvali, baholar va masofaviy ta'lim platformasiga kirish.",
+    "keywords_uz": ["jadval", "hemis", "lms", "portal", "kabinet", "baho", "davomat", "parol"]
+  },
+  {
+    "situation_id": "certificates",
+    "order": 4,
+    "category_code": "DOC",
+    "title_uz": "Talabalik ma'lumotnomasi va akademik ma'lumotnoma",
+    "title_en": "Student Certificates and Academic Transcripts",
+    "summary_uz": "O'qish joyidan ma'lumotnoma, transkript va rasmiy tasdiqlovchi hujjatlarni olish tartibi.",
+    "keywords_uz": ["ma'lumotnoma", "spravka", "transkript", "dekanat", "hujjat"]
+  },
+  {
+    "situation_id": "exam_retakes",
+    "order": 5,
+    "category_code": "EXM",
+    "title_uz": "Qayta topshirish, akademik qarzdorlik va apellyatsiya",
+    "title_en": "Exam Retakes, Academic Debt and Grade Appeals",
+    "summary_uz": "Imtihonni qayta topshirish, bahodan norozilik (apellyatsiya) va akademik qarzni yopish.",
+    "keywords_uz": ["imtihon", "qayta topshirish", "qarzdorlik", "apellyatsiya", "sessiya"]
+  },
+  {
+    "situation_id": "dormitory",
+    "order": 6,
+    "category_code": "ACC",
+    "title_uz": "Talabalar turar joyi va yashash sharoitlari",
+    "title_en": "Student Dormitory and Accommodation",
+    "summary_uz": "Yotoqxonaga onlayn ariza topshirish yoki Farg'onada xavfsiz turar joy tanlash bo'yicha yo'l-yo'riq.",
+    "keywords_uz": ["yotoqxona", "turar joy", "ijara", "ttj", "uy"]
+  },
+  {
+    "situation_id": "transfer_mobility",
+    "order": 7,
+    "category_code": "MOB",
+    "title_uz": "Akademik ta'til, o'qishni ko'chirish va xalqaro mobillik",
+    "title_en": "Academic Leave, Transfer and Student Mobility",
+    "summary_uz": "O'qishni ko'chirish, akademik ta'til rasmiylashtirish hamda Erasmus+ va almashinuv dasturlari.",
+    "keywords_uz": ["ko'chirish", "perevod", "akademik ta'til", "erasmus", "mobillik", "almashinuv"]
+  },
+  {
+    "situation_id": "scholarships",
+    "order": 8,
+    "category_code": "SCH",
+    "title_uz": "Stipendiya, grantlar va chegirmalar",
+    "title_en": "Scholarships, Grants and Tuition Discounts",
+    "summary_uz": "Davlat stipendiyalari, akademik yutuqlar bo'yicha imtiyozlar va grant imkoniyatlari.",
+    "keywords_uz": ["stipendiya", "grant", "chegirma", "imtiyoz", "ijtimoiy yordam"]
+  },
+  {
+    "situation_id": "library_thesis",
+    "order": 9,
+    "category_code": "LIB",
+    "title_uz": "Kutubxona, akademik halollik va bitiruv ishi",
+    "title_en": "Library, Academic Integrity and Final Thesis",
+    "summary_uz": "Elektron kutubxona resurslari, akademik halollik qoidalari va bitiruv malakaviy ishiga talablar.",
+    "keywords_uz": ["kutubxona", "unilibrary", "halollik", "plagiat", "bitiruv", "diplom", "bmi"]
+  },
+  {
+    "situation_id": "official_contacts",
+    "order": 10,
+    "category_code": "CNT",
+    "title_uz": "Rasmiy aloqa, dekanat va talabalarni qo'llab-quvvatlash",
+    "title_en": "Official Contacts, Dean's Office and Student Support",
+    "summary_uz": "Tasdiqlangan manzil, call-markaz telefon raqamlari, rasmiy pochta va bo'limlarga murojaat qilish.",
+    "keywords_uz": ["aloqa", "telefon", "manzil", "pochta", "rahbariyat", "call-center", "dekanat"]
+  }
+]
