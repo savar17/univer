@@ -11,7 +11,7 @@ DEFAULT_USER_AGENT = (
     "RNU-Fergana-StudentSupportGuide-Monitor/1.0 "
     "(academic-research; +https://github.com/savar17/univer)"
 )
-MAX_BODY_BYTES = 2 * 1024 * 1024  # 2 MB cap to avoid oversized/binary downloads
+MAX_BODY_BYTES = 2 * 1024 * 1024  # katta pdf yoki rasm yuklanib ketmasligi uchun 2MB limit
 
 
 @dataclass
@@ -34,6 +34,7 @@ def fetch_page(
     session: requests.Session | None = None,
 ) -> FetchResult:
     """Fetch an HTML page politely and categorize HTTP, network, or payload failures."""
+    # .uz saytlar ba'zan sekin ochiladi, shunga default timeout 15s
     client = session or requests.Session()
     headers = {
         "User-Agent": DEFAULT_USER_AGENT,
@@ -130,6 +131,7 @@ def fetch_page(
             content_type=ctype,
         )
 
+    # html emas bo'lsa parse qilib o'tirmaymiz
     if ctype and not any(tok in ctype for tok in ("text/html", "application/xhtml", "text/plain")):
         return FetchResult(
             url=url,

@@ -122,6 +122,7 @@ def run_monitoring_cycle(
         fetch: FetchResult = fetch_page(url, timeout_seconds=timeout_seconds, session=session)
         if not fetch.ok or not fetch.html:
             counts["failed"] += 1
+            # sayt ishlamay qolsa eski snapshotni saqlab qolamiz, o'chirmaymiz
             retained = prev_snap is not None
             if retained:
                 counts["last_good_retained_on_failure"] += 1
@@ -177,6 +178,7 @@ def run_monitoring_cycle(
             continue
 
         if prev_snap is None:
+            # birinchi marta tekshirilganda baza sifatida yoziladi
             save_snapshot(snap_path, sid, extracted, checked_at)
             counts["baseline_initialized"] += 1
             source_results.append(
@@ -204,7 +206,7 @@ def run_monitoring_cycle(
 
         if diff.changed:
             counts["changed_flagged"] += 1
-            # Do NOT overwrite verified baseline snapshot until human reviewer approves!
+            # yangi o'zgarishni darrov chiqarmaymiz, avval tekshirish kerak
             for iid in affected:
                 instruction_flags[iid] = "review_required"
             review_item = {

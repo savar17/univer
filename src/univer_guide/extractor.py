@@ -28,7 +28,7 @@ DEFAULT_STRIP_SELECTORS = [
     "[aria-hidden='true']",
 ]
 
-# Volatile noise patterns stripped before comparison to reduce false alerts.
+# vaqt, counter va tokenlar har safar o'zgaradi, shularni olib tashlaymiz
 NOISE_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     # Dynamic timestamps / clocks (e.g., "Updated: 14:22:09", "2026-12-14 23:10:05")
     (re.compile(r"\b\d{1,2}:\d{2}(:\d{2})?\s*(AM|PM|UZT|UTC|EET)?\b", re.IGNORECASE), " "),
@@ -41,7 +41,7 @@ NOISE_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"©\s*\d{4}(\s*[-–]\s*\d{4})?", re.IGNORECASE), " "),
 ]
 
-# Key factual entities guarded against threshold suppression (1-token factual edits matter).
+# telefon, sana va summa kichkina o'zgarsa ham qolib ketmasin
 PHONE_RE = re.compile(r"\+?\d{3}[\s\-]?\(?\d{2}\)?[\s\-]?\d{3}[\s\-]?\d{2}[\s\-]?\d{2}")
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 DATE_RE = re.compile(
@@ -96,6 +96,7 @@ def _select_main_node(soup: BeautifulSoup, css_selector: str) -> tuple[Any, str]
             best = max(nodes, key=lambda n: len(n.get_text(" ", strip=True)))
             if best.get_text(" ", strip=True):
                 return best, sel
+    # ba'zi sahifalarda main yo'q, shunga body ga tushadi
     return (soup.body or soup), "fallback_body"
 
 

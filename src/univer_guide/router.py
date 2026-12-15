@@ -9,6 +9,7 @@ from univer_guide.schema import KnowledgeBase
 
 def get_default_university_id(kb: KnowledgeBase) -> str:
     """Return the default prioritized university_id (RNU Fergana Branch)."""
+    # agar universitet tanlanmasa, default RNU Farg'ona chiqadi
     for uni in sorted(kb.universities, key=lambda item: item.get("priority", 99)):
         if uni.get("is_default"):
             return uni["university_id"]
@@ -50,6 +51,7 @@ def route_guidance(
         effective_status = flags.get(inst["instruction_id"], inst.get("review_status", "verified"))
         card["review_status"] = effective_status
 
+        # boshqa unining rasmiy yo'riqnomasi aralashib ketmasligi kerak
         if not inst.get("is_general") and inst.get("university_id") == selected_uid:
             card["badge_uz"] = "Rasmiy OTM yo'riqnomasi"
             card["sources"] = [
@@ -85,6 +87,7 @@ def route_guidance(
 
 def search_situations(kb: KnowledgeBase, query: str) -> list[dict[str, Any]]:
     """Deterministic keyword search across Uzbek/English situation titles and keywords."""
+    # oddiy qidiruv, hozircha shu yetadi
     cleaned = query.strip().lower()
     if not cleaned:
         return sorted(kb.situations, key=lambda s: s.get("order", 99))
