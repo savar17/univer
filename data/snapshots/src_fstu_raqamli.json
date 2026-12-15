@@ -1,0 +1,15 @@
+{
+  "source_id": "src_fstu_raqamli",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "44c49cb473c06f70896cb9384252df396f65b08a85db1c4ba4bb85a636cb33f6",
+  "normalized_sha256": "dc66d04d20a6e1920d4407fc697bf6ebc45cf00dff0569f6d9a7a21a0af703aa",
+  "normalized_text": "FARG'ONA DAVLAT TEXNIKA UNIVERSITETI\nRaqamli universitet platformasi\nLogin\nParol\nKirish\nyoki\nFace ID orqali kirish\nyoki\nHEMIS xodim\nHEMIS talaba",
+  "word_count": 20,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}

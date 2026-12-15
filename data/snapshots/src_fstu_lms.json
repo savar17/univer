@@ -1,0 +1,15 @@
+{
+  "source_id": "src_fstu_lms",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "429838bf74be5605e96b768420c8fc6cd378c380053ea76f28c7e11ca11e041f",
+  "normalized_sha256": "bf361206a57d81140d9fbded16e258f0daa0132b0bb7a68dcfffbe8cad72a0f7",
+  "normalized_text": "Asosiy mundarijaga o‘tish\nO'zbekcha ‎(uz)‎\nEnglish ‎(en)‎\nO'zbekcha ‎(uz)‎\nРусский ‎(ru)‎\nFARG'ONA DAVLAT TEXNIKA UNIVERSITETI\nMASOFAVIY TA'LIM PLATFORMASI\nTizimga kirish\nFoydalanuvchi nomi\nParol\nTizimga kirish\nParolni unutdingizmi?\nYOKI\nHEMIS xodim\nHEMIS talaba\nFace ID orqali kirish",
+  "word_count": 36,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "body"
+}

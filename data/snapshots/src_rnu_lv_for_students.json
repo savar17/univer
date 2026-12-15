@@ -1,0 +1,15 @@
+{
+  "source_id": "src_rnu_lv_for_students",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "5c928cf46c7df465de918b64ba1e71522cb0c2d3dda5fa6d6306ecf9b24ca4f2",
+  "normalized_sha256": "fb0e194edf442d4705c3f0cac762926399521af9e4f235c59459f53ecc29cc2e",
+  "normalized_text": "Navigate\nFor students\nHome\nHome\nFor students\nFor students\nGet all the up-to-date information you need for students at the Riga Nordic University (RNU):\nScholarships and accommodation\nCareer and traineeship opportunities\nStudent Council and News\nRNU activities\nResources and materials\nBusiness incubator\nTraining and RNU management tools\nRNU ITALY\nScholarships & Discounts\nCareer Centre\nAccommodation\nStudent Council\nLibrary\nBusiness incubator\nCertificate verification\nStudent Portal\nRNU merch",
+  "word_count": 66,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}

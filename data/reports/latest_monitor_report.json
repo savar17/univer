@@ -1,0 +1,406 @@
+{
+  "checked_at": "2026-12-15T20:38:51Z",
+  "run_mode": "live_http",
+  "detector_config": {
+    "min_changed_tokens": 3,
+    "use_entity_guard": true
+  },
+  "summary": {
+    "total_checked": 26,
+    "unchanged": 0,
+    "baseline_initialized": 16,
+    "changed_flagged": 0,
+    "failed": 10,
+    "last_good_retained_on_failure": 0
+  },
+  "instruction_flags": {
+    "inst_fersu_admission": "source_unavailable",
+    "inst_fersu_schedule": "source_unavailable",
+    "inst_fersu_certificates": "source_unavailable",
+    "inst_fersu_contacts": "source_unavailable",
+    "inst_fersu_library": "source_unavailable",
+    "inst_fersu_tuition": "source_unavailable",
+    "inst_fstu_admission": "source_unavailable",
+    "inst_fstu_certificates": "source_unavailable",
+    "inst_fstu_contacts": "source_unavailable",
+    "inst_fstu_library": "source_unavailable"
+  },
+  "sources": [
+    {
+      "source_id": "src_rnu_home",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.uz/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 15433.07,
+      "word_count": 714,
+      "affected_instructions": [
+        "inst_rnu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_about",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.uz/about/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 11839.84,
+      "word_count": 686,
+      "affected_instructions": [
+        "inst_rnu_admission"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_programmes",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.uz/programmes/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 6179.51,
+      "word_count": 129,
+      "affected_instructions": [
+        "inst_rnu_admission",
+        "inst_rnu_mobility"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_admission_form",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.uz/admission-form/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 6085.81,
+      "word_count": 200,
+      "affected_instructions": [
+        "inst_rnu_admission"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_contacts",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.uz/contacts/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 4213.66,
+      "word_count": 24,
+      "affected_instructions": [
+        "inst_rnu_tuition",
+        "inst_rnu_certificates",
+        "inst_rnu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_news",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.uz/news/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 4038.24,
+      "word_count": 344,
+      "affected_instructions": [
+        "inst_rnu_schedule",
+        "inst_rnu_scholarships"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_lv_branches",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.lv/en/branches/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 4569.18,
+      "word_count": 88,
+      "affected_instructions": [
+        "inst_rnu_certificates",
+        "inst_rnu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_lv_for_students",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.lv/en/for-students/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 492.27,
+      "word_count": 66,
+      "affected_instructions": [
+        "inst_rnu_schedule",
+        "inst_rnu_certificates",
+        "inst_rnu_exams"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_lv_documents",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.lv/en/documents/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 11957.79,
+      "word_count": 199,
+      "affected_instructions": [
+        "inst_rnu_exams",
+        "inst_rnu_library"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_lv_library",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.lv/en/library/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 2298.77,
+      "word_count": 213,
+      "affected_instructions": [
+        "inst_rnu_library"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_lv_tuition",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.lv/en/admission/tuition-fees/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 491.78,
+      "word_count": 181,
+      "affected_instructions": [
+        "inst_rnu_tuition",
+        "inst_rnu_scholarships"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_rnu_lv_erasmus",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.lv/en/erasmus/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 481.83,
+      "word_count": 133,
+      "affected_instructions": [
+        "inst_rnu_mobility",
+        "inst_rnu_scholarships"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_home",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 2972.25,
+      "word_count": 459,
+      "affected_instructions": [
+        "inst_fersu_schedule",
+        "inst_fersu_dormitory",
+        "inst_fersu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_qabul",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/uz/pages/qabul-2026",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 249.62,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fersu_admission"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_bakalavriat",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/uz/pages/bakalavriat",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 247.2,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fersu_admission",
+        "inst_fersu_schedule"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_magistratura",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/uz/pages/magistratura",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 246.58,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fersu_admission"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_fakultetlar",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/uz/pages/fakultetlar",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 245.68,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fersu_certificates",
+        "inst_fersu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_unilibrary",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/uz/pages/unilibrary",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 249.88,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fersu_library"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_rahbariyat",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/uz/pages/universitet-rahbariyati",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 246.21,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fersu_certificates",
+        "inst_fersu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fdu_rekvizitlar",
+      "university_id": "fersu",
+      "source_url": "https://fdu.uz/uz/pages/rekvizitlar",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 252.28,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fersu_tuition"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fstu_home",
+      "university_id": "fstu",
+      "source_url": "https://fstu.uz/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 1352.33,
+      "word_count": 354,
+      "affected_instructions": [
+        "inst_fstu_dormitory",
+        "inst_fstu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fstu_bakalavr",
+      "university_id": "fstu",
+      "source_url": "https://fstu.uz/uz/menu/bakalavr-bosqichi-yonalishlari",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 353.18,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fstu_admission"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fstu_fakultetlar",
+      "university_id": "fstu",
+      "source_url": "https://fstu.uz/uz/menu/fakultetlar",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 374.06,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fstu_certificates",
+        "inst_fstu_contacts"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fstu_kutubxona",
+      "university_id": "fstu",
+      "source_url": "https://fstu.uz/uz/menu/kutubxona",
+      "status": "failed",
+      "http_status": 404,
+      "error_type": "http_404",
+      "error_message": "HTTP 404 Not Found",
+      "latency_ms": 372.88,
+      "last_good_snapshot_retained": false,
+      "affected_instructions": [
+        "inst_fstu_library"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fstu_lms",
+      "university_id": "fstu",
+      "source_url": "https://lms.fstu.uz/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 1375.26,
+      "word_count": 36,
+      "affected_instructions": [
+        "inst_fstu_schedule"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    },
+    {
+      "source_id": "src_fstu_raqamli",
+      "university_id": "fstu",
+      "source_url": "https://raqamli.fstu.uz/",
+      "status": "baseline_initialized",
+      "http_status": 200,
+      "latency_ms": 1690.61,
+      "word_count": 20,
+      "affected_instructions": [
+        "inst_fstu_schedule",
+        "inst_fstu_certificates"
+      ],
+      "checked_at": "2026-12-15T20:38:51Z"
+    }
+  ]
+}

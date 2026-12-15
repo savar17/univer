@@ -1,0 +1,24 @@
+{
+  "source_id": "src_rnu_lv_tuition",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "16c3183a8942f956ab49a14963451ab65b84e9d02cb36200390692ef32faf2e4",
+  "normalized_sha256": "f0d1365b5f12d4703b6431ff936b6ebfd51b9bf79577f9132b967578bba12942",
+  "normalized_text": "Navigate\nTuition fees\nHome\nAdmission\nHome\nAdmission\nTuition fees\nTuition fees\nStudents\nProgramme\nFee (per year)\nFor applicants from the European Union and Ukraine\nBachelor and short-cycle programmes\n2700 EUR\nFor applicants from other countries\nBachelor and short-cycle programmes\n3300 EUR\nFor applicants from the European Union and Ukraine\nMaster’s programmes (2 years)\n2700 EUR\nFor applicants from the European Union and Ukraine\nMaster’s programmes (1.1 year)\n3300 EUR\nFor applicants from other countries\nMaster’s programmes\n3900 EUR\nRegistration fee (non-refundable)\nPrice\nFor applicants from the Republic of Latvia\n45 EUR\nFor applicants from countries with an additional test\n500 EUR\nFor foreign applicants\n300 EUR\nFor foreign students based in Latvia\n180 EUR\nFor applicants who are in Latvia with a permanent TUA\n115 EUR\nFinance Department\nAddress: Valerijas Seiles street 1 – 5, Riga, LV-1019, Latvia\nPhone:\n+371 67100545\nE-mail\n:\n[email protected]\nReception hours of the Finance Department\nMonday – Friday: – Saturday, Sunday: closed\nPayment Office Opening Hours\nMonday – Friday: – Saturday, Sunday: closed\nApplication procedure\nVisas and permits\nTuition fees\nStudy credit\nCourses\nRegistration form",
+  "word_count": 181,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": [
+      "115 eur",
+      "180 eur",
+      "2700 eur",
+      "300 eur",
+      "3300 eur",
+      "3900 eur",
+      "45 eur",
+      "500 eur"
+    ]
+  },
+  "used_selector": "main"
+}

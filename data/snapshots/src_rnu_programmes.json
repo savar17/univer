@@ -1,0 +1,15 @@
+{
+  "source_id": "src_rnu_programmes",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "6658daf2a4bdfc925a8cf222f2f92c5f555e816153f7135d951d60adb3fd5cb7",
+  "normalized_sha256": "e899ebde87c51c10b6f56e394c857bab257656aba8cff0997af1b017d30f0c3a",
+  "normalized_text": "Navigate\nProgrammes\nHome\nHome\nProgrammes\nProgrammes\nBachelor programmes\nMaster programmes\nBusiness Administration\nTake leading positions and build careers in the sphere of business, public and-commercial organisations, to establish your own businesses.\nLearn more\nBusiness Adminstration in Tourism\nBecome company managers in the field of tourism, who are able to establish and manage new, innovative and competitive companies in the global tourism market.\nLearn more\nInformation Systems\nBecome a system analyst who is able to design and develop competitive software products, provide the required documentation, and operational support.\nLearn more\nBusiness Administration\nBecome an expert who has skills and knowledge necessary to navigate today’s dynamic business landscape.\nLearn more\nComputer Systems\nBecome professionals in the dynamic and competitive field of computer science and informatics.\nLearn more\nBachelor degree\nMasters degree",
+  "word_count": 129,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}

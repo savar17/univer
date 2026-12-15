@@ -1,0 +1,15 @@
+{
+  "source_id": "src_rnu_admission_form",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "d5a126a5061c5666ebdda0093d11a8c741cbb058e2d377c92c108d9522323045",
+  "normalized_sha256": "92e6755e2dd38ce08bf4212a95e3f313c9dcafcd014d5cd7042d9f57d83fe8ea",
+  "normalized_text": "Navigate\nAdmission form\nHome\nAdmission\nHome\nAdmission\nAdmission form\nAdmission form\nAt\nRiga Nordic University in Uzbekistan\n, we welcome students from around the world to join our international academic community guided by top experts from\nUzbekistan\nand the\nEuropean Union\n. We offer a supportive learning environment that combines academic excellence with real-world business insights.\nTo start your educational journey with us, simply fill out the application form and submit the required documents. We look forward to helping you achieve your academic and career goals!\n\"\n*\n\" indicates required fields\nPhone\nThis field is for validation purposes and should be left unchanged.\nName\n*\nSurname\n*\nPlace of Birth\n*\nE-mail\n*\nPhone number\n*\nPhone number\nRegion\n*\nSelect the Region\nRepublic of Karakalpakstan\nAndijan Region\nBukhara Region\nFergana Region\nJizzakh Region\nKhorezm Region\nNamangan Region\nNavoiy Region\nKashkadarya Region\nSamarkand Region\nSyrdarya Region\nSurkhandarya Region\nTashkent Region\nTashkent City\nProgram of Study\n*\nSelect the Program of Study\nBusiness Administration Bachelor\nBusiness Administration in Tourism Bachelor\nInformation Systems Bachelor\nPreferred Campus\n*\nSelect the Preferred Campus / Branch\nRiga\nTashkent\nFergana\nAgent’s Full Name (if applicable)\nSubmit request\nAdmission form\nProcess\nTerms & conditions\nPayment\nFAQ",
+  "word_count": 200,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}

@@ -1,0 +1,21 @@
+{
+  "source_id": "src_rnu_lv_branches",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "519112e6b5b4130f9c7e39d53fffe4d5d28955872965410e00c40e2d67cffcce",
+  "normalized_sha256": "4f4065b01aa5759d66fb7167f680fdc28ce6b605c1fe4a8d381673e474e73b2c",
+  "normalized_text": "Navigate\nBranches\nHome\nContact\nHome\nContact\nBranches\nBranches\nRNU branch in Latgale\nAddress: 17 Kandavas Street, Daugavpils, LV-5401, Latvia\nPhone:\n+37127867438\n,\n+37129838129\nEmail:\n[email protected]\nRNU branch in Uzbekistan\nAddress: Fergana, Fergana Province, Uzbekistan\nPhone:\n+998985767767\n,\n+998732400114\n,\n+998908320308\n,\n+998905610839\nEmail:\n[email protected]\n,\nwww.rnu.uz\nRNU Official Representation in Uzbekistan\nAddress: 88GJ+M42, Buyuk Ipak Yo’li, Tashkent, Tashkent, Uzbekistan\nPhone:\n+998732400114\n,\n+998908320308\n,\n+998905610839\nEmail:\n[email protected]\n,\nwww.RNU.uz\nRNU in Ukraine\nAddress: RNU Cherkasy Regional Representative Office\nPhone:\n+380632963997\nEmail:\n[email protected]\nDepartments\nBranches",
+  "word_count": 88,
+  "factual_entities": {
+    "phones": [
+      "+380632963997",
+      "+998732400114",
+      "+998905610839",
+      "+998908320308",
+      "+998985767767"
+    ],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}

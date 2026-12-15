@@ -1,0 +1,15 @@
+{
+  "source_id": "src_rnu_lv_erasmus",
+  "last_good_checked_at": "2026-12-15T20:38:51Z",
+  "raw_sha256": "505d41861ff16303e243b8fee5b709ab6ee9989a8910940bdba28d01d4a432ac",
+  "normalized_sha256": "e649cf1aff6b5cc359f193c713d410879f7e2f917cf742e8565d30643b1b5aa9",
+  "normalized_text": "Navigate\nERASMUS+\nHome\nHome\nERASMUS+\nERASMUS+\nKarina Lazareva\nERASMUS+ Coordinator\nExternal Relations Department Coordinator\nPhone:\n+371 67114518\nE-mail:\n[email protected]\nErasmus+ is the European Union programme for mobility and cooperation in higher education,\ntraining, youth and sport, funded by the European Commission.\nOne of the key actions of the new programme is the mobility of people for learning purposes. Erasmus+ Learning Mobility is an opportunity for those involved in education and training to learn and gain experience abroad. Learning mobility allows students, teachers, lecturers, academic staff, those involved in educational development at any level to travel to an Erasmus+ partner country to study, deepen their professionalism and bring back to Latvia new academic, professional and life experiences.\nAbout the programme\nErasmus+ lecturers and staff\nErasmus+ Studies\nErasmus+ traineeships\nErasmus+ experience\nErasmus+ Incoming Students",
+  "word_count": 133,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}
