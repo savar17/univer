@@ -2,8 +2,8 @@ name: Scheduled Official Source Monitor
 
 on:
   schedule:
-    # Run every Monday at 04:00 UTC (09:00 Tashkent/Fergana time)
-    - cron: "0 4 * * 1"
+    # Run every night at 22:00 UTC (03:00 Tashkent/Fergana UTC+5, 00:00 Riga)
+    - cron: "0 22 * * *"
   workflow_dispatch:
 
 permissions:
@@ -29,7 +29,7 @@ jobs:
       - name: Run automated source monitoring
         env:
           PYTHONPATH: src
-        run: python -m univer_guide.cli monitor --timeout 20 --rebuild-web
+        run: python -m univer_guide.cli monitor --timeout 30 --rebuild-web
 
       - name: Upload monitoring report artifacts
         uses: actions/upload-artifact@v4
