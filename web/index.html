@@ -3,78 +3,177 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Talaba Yordamchi — Farg'ona OTMlari uchun rasmiy manbali yo'riqnoma</title>
+  <title>Talaba Yordamchi — Farg'ona OTMlari rasmiy axborot portali</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Overpass:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="utility-brand">FARG'ONA TALABALAR PORTALI</span>
+        <span class="utility-note">Avtomatik tungi monitoring: <strong>Har kuni 03:00</strong></span>
+      </div>
+      <div class="utility-right" id="utility-meta" aria-live="polite">
+        <span>Yuklanmoqda...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand-block">
-        <p class="eyebrow">Farg'ona oliy ta'lim muassasalari | Rasmiy manbalar monitoringi</p>
-        <h1>Talaba Yordamchi</h1>
-        <p class="subtitle">
-          Talabalar uchun kundalik vaziyatlar bo'yicha rasmiy manbalarga asoslangan bosqichma-bosqich qo'llanma.
-        </p>
+      <div class="brand-wrap">
+        <div class="brand-mark" aria-hidden="true">TY</div>
+        <div>
+          <div class="brand-title">TALABA YORDAMCHI</div>
+          <div class="brand-sub">Farg'ona OTMlari bo'yicha rasmiy axborot va xizmatlar katalogi</div>
+        </div>
       </div>
-      <div class="header-meta" id="monitor-meta" aria-live="polite">
-        <span class="meta-item">Yuklanmoqda...</span>
-      </div>
+
+      <nav class="main-nav" aria-label="Asosiy bo'limlar">
+        <a href="#universities-section" class="nav-link active">OTM katalogi</a>
+        <a href="#portal-workspace" class="nav-link">Yo'riqnomalar</a>
+        <a href="#sources-drawer-section" class="nav-link">Rasmiy manbalar</a>
+        <a href="#partner-services" class="nav-link">Foydali xizmatlar</a>
+      </nav>
+
+      <a href="#portal-workspace" id="header-cta" class="header-cta">
+        Qabul 2026 →
+      </a>
     </div>
   </header>
 
-  <main class="container main-layout">
-    <section class="panel selector-section" aria-labelledby="uni-heading">
-      <div class="panel-header">
-        <h2 id="uni-heading">1. Oliy ta'lim muassasasini tanlang</h2>
-        <p class="muted">Tanlangan universitetning rasmiy yo'riqnomalari ustuvor tartibda ko'rsatiladi.</p>
-      </div>
+  <!-- Commercial Hero + Instant Search -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Rasmiy manbalarga bog'langan amaliy qo'llanma</p>
+        <h1>Universitetdagi har qanday vaziyat uchun aniq qadamlar — bir joyda</h1>
+        <p class="hero-subtitle">
+          RNU Farg'ona filiali, FarDU va FDTU talabalari uchun ochiq rasmiy sahifalardan olingan, har kecha avtomatik tekshiriladigan yo'riqnomalar.
+        </p>
 
-      <div id="university-tabs" class="uni-tabs" role="tablist" aria-label="Farg'ona universitetlari"></div>
-      <div id="university-info" class="uni-info"></div>
-    </section>
-
-    <section class="workspace-grid">
-      <aside class="panel situations-panel" aria-labelledby="sit-heading">
-        <div class="panel-header">
-          <h2 id="sit-heading">2. Talaba vaziyatlari</h2>
-        </div>
-        <div class="search-box">
+        <form id="hero-search-form" class="hero-search-bar" role="search">
           <label for="situation-search" class="sr-only">Vaziyat bo'yicha qidirish</label>
           <input
             id="situation-search"
             type="search"
-            placeholder="Qidirish: shartnoma, qabul, yotoqxona, HEMIS..."
+            placeholder="Vaziyatni kiriting: qabul, shartnoma, HEMIS, yotoqxona, Erasmus..."
             autocomplete="off"
           />
+          <button type="submit" class="search-submit">Qidirish</button>
+        </form>
+
+        <div class="quick-tags" aria-label="Tezkor mavzular">
+          <span class="quick-tags-label">Tezkor mavzular:</span>
+          <button type="button" class="quick-tag" data-quick-sit="admission">Qabul 2026</button>
+          <button type="button" class="quick-tag" data-quick-sit="tuition_contract">Kontrakt va to'lov</button>
+          <button type="button" class="quick-tag" data-quick-sit="schedule_portal">Portal / HEMIS</button>
+          <button type="button" class="quick-tag" data-quick-sit="dormitory">Yotoqxona</button>
+          <button type="button" class="quick-tag" data-quick-sit="transfer_mobility">Erasmus+ va ko'chirish</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip" id="kpi-strip">
+        <div class="kpi-cell">
+          <div class="kpi-value" id="kpi-unis">3 ta OTM</div>
+          <div class="kpi-label">RNU Farg'ona filiali (asosiy), FarDU va FDTU</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-value" id="kpi-sources">30 ta rasmiy sahifa</div>
+          <div class="kpi-label">Har kecha GitHub Actions orqali avtomatik nazorat</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-value">100% manba havolasi</div>
+          <div class="kpi-label">Generativ AI siz — faqat tekshirilgan rasmiy qadamlar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Portal Body -->
+  <main class="container main-layout">
+    <!-- 1. Featured University Directory -->
+    <section id="universities-section" class="directory-section" aria-labelledby="uni-heading">
+      <div class="section-bar">
+        <h2 id="uni-heading">1. Oliy ta'lim muassasasini tanlang</h2>
+        <span class="muted">Tanlangan universitetning rasmiy yo'riqnomalari ustuvor ko'rsatiladi</span>
+      </div>
+      <div id="university-tabs" class="uni-cards-grid" role="tablist" aria-label="Farg'ona universitetlari"></div>
+    </section>
+
+    <!-- 2. 3-Column Commercial Information Portal Grid -->
+    <section id="portal-workspace" class="portal-grid">
+      <!-- Left Rail: 10 Student Situations -->
+      <aside class="panel rail-left" aria-labelledby="sit-heading">
+        <div class="rail-head">
+          <h2 id="sit-heading">2. Vaziyatlar katalogi</h2>
         </div>
         <div id="situation-list" class="situation-list" role="listbox" aria-label="Talaba vaziyatlari"></div>
       </aside>
 
-      <section class="guidance-panel" aria-live="polite">
+      <!-- Center Column: Editorial Step-by-Step Guidance -->
+      <section class="center-column" aria-live="polite">
         <div id="guidance-content" class="guidance-stack">
           <div class="panel empty-state">Ma'lumotlar yuklanmoqda...</div>
         </div>
 
-        <details class="panel sources-drawer">
+        <details id="sources-drawer-section" class="panel sources-drawer">
           <summary>Kuzatilayotgan rasmiy sahifalar ro'yxati (<span id="uni-source-count">0</span>)</summary>
           <div id="uni-sources-list" class="sources-list"></div>
         </details>
       </section>
+
+      <!-- Right Rail: Action Box, Useful Portals, Nightly Monitor -->
+      <aside class="rail-right">
+        <div class="panel contact-widget" id="university-info"></div>
+
+        <div class="panel services-widget" id="partner-services">
+          <div class="widget-head">
+            <span>Foydali rasmiy xizmatlar</span>
+            <span class="slot-tag">Portal</span>
+          </div>
+          <div class="service-items">
+            <div class="service-item accent-amber">
+              <div class="service-title">RNU Farg'ona — Onlayn Qabul</div>
+              <p>Bakalavriat dasturlariga onlayn ariza topshirish va qabul shartlari.</p>
+              <a href="https://rnu.uz/admission/" target="_blank" rel="noopener noreferrer">rnu.uz/admission →</a>
+            </div>
+            <div class="service-item accent-teal">
+              <div class="service-title">Unilibrary.uz — Elektron kutubxona</div>
+              <p>O'zbekiston OTMlari uchun darsliklar, ilmiy maqolalar va dissertatsiyalar bazasi.</p>
+              <a href="https://unilibrary.uz/" target="_blank" rel="noopener noreferrer">unilibrary.uz →</a>
+            </div>
+            <div class="service-item accent-slate">
+              <div class="service-title">Davlat qabul portali (my.uzbmb.uz)</div>
+              <p>Davlat universitetlari bakalavriatiga elektron hujjat topshirish tizimi.</p>
+              <a href="https://my.uzbmb.uz/" target="_blank" rel="noopener noreferrer">my.uzbmb.uz →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="monitor-widget" id="monitor-widget">
+          <div class="monitor-widget-head">Monitoring holati</div>
+          <div id="monitor-widget-body" class="monitor-widget-body"></div>
+        </div>
+      </aside>
     </section>
   </main>
 
+  <!-- Commercial Institutional Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>
-        <strong>Ma'lumot manbalari va shaffoflik:</strong> Ushbu tizim so'rov vaqtida generativ sun'iy intellektdan foydalanmaydi.
-        Har bir rasmiy yo'riqnoma ochiq universitet sahifasiga havola va tekshirilgan sana bilan ko'rsatiladi; rasmiy sahifa mavjud bo'lmagan holatlarda aniq belgilangan <em>Umumiy tavsiya</em> taqdim etiladi.
-      </p>
-      <p class="footer-small">
-        Riga Nordic University (42484 Information Systems) | GitHub Pages &amp; GitHub Actions
-      </p>
+      <div class="footer-about">
+        <strong>Talaba Yordamchi</strong> — Farg'ona oliy ta'lim muassasalari talabalari uchun rasmiy manbalarga asoslangan yo'riqnoma.
+        Tizim foydalanuvchi so'rovi vaqtida generativ sun'iy intellektdan foydalanmaydi; har bir rasmiy yo'riqnoma manba havolasi va tekshirilgan sana bilan ko'rsatiladi.
+      </div>
+      <div class="footer-meta">
+        42484 Information Systems | GitHub Pages &amp; GitHub Actions
+      </div>
     </div>
   </footer>
 

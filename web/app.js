@@ -42,29 +42,63 @@ function hasOfficialCoverage(universityId, situationId) {
   );
 }
 
-function renderHeaderMeta() {
-  const el = document.getElementById("monitor-meta");
+function countUniversityCoverage(universityId) {
+  const officialCount = state.bundle.instructions.filter(
+    (inst) => !inst.is_general && inst.university_id === universityId
+  ).length;
+  const sourceCount = state.bundle.sources.filter(
+    (src) => src.university_id === universityId
+  ).length;
+  return { officialCount, sourceCount };
+}
+
+function renderTopMeta() {
   const metrics = state.bundle.validation_metrics || {};
+  const uniCount = metrics.universities_count || state.bundle.universities.length;
+  const srcCount = metrics.sources_count || state.bundle.sources.length;
   const checkedAt = state.bundle.monitor_checked_at
     ? state.bundle.monitor_checked_at.slice(0, 10)
     : (state.bundle.generated_at || "").slice(0, 10);
 
-  el.innerHTML = `
-    <span class="meta-pill">OTMlar: ${escapeHtml(metrics.universities_count || state.bundle.universities.length)} • Rasmiy sahifalar: ${escapeHtml(metrics.sources_count || state.bundle.sources.length)}</span>
-    <span class="meta-pill">Oxirgi tekshiruv: ${escapeHtml(checkedAt)}</span>
-  `;
+  const utilEl = document.getElementById("utility-meta");
+  if (utilEl) {
+    utilEl.innerHTML = `
+      <span>${escapeHtml(srcCount)} ta rasmiy manba</span>
+      <span class="utility-highlight">Oxirgi tekshiruv: ${escapeHtml(checkedAt)}</span>
+    `;
+  }
+
+  const kpiUnis = document.getElementById("kpi-unis");
+  const kpiSources = document.getElementById("kpi-sources");
+  if (kpiUnis) kpiUnis.textContent = `${uniCount} ta OTM`;
+  if (kpiSources) kpiSources.textContent = `${srcCount} ta rasmiy sahifa`;
+
+  // o'ng paneldagi monitoring vidjeti
+  const monBody = document.getElementById("monitor-widget-body");
+  if (monBody) {
+    const summary = state.bundle.monitor_summary || {};
+    const changed = summary.changed_flagged != null ? summary.changed_flagged : 0;
+    const failed = summary.failed != null ? summary.failed : 0;
+    monBody.innerHTML = `
+      <div class="monitor-row"><span>Jadval:</span><strong>Har kecha 03:00</strong></div>
+      <div class="monitor-row"><span>Oxirgi sana:</span><strong>${escapeHtml(checkedAt)}</strong></div>
+      <div class="monitor-row"><span>Kuzatilayotgan sahifalar:</span><strong>${escapeHtml(srcCount)} ta</strong></div>
+      <div class="monitor-row"><span>Tekshiruv kutayotgan:</span><strong>${escapeHtml(changed)} ta</strong></div>
+      <div class="monitor-row"><span>So'nggi xato javoblar:</span><strong>${escapeHtml(failed)} ta</strong></div>
+    `;
+  }
 }
 
 function renderUniversities() {
   const tabsEl = document.getElementById("university-tabs");
   const infoEl = document.getElementById("university-info");
+  const totalSits = state.bundle.situations.length;
 
   tabsEl.innerHTML = state.bundle.universities
     .map((uni) => {
       const isActive = uni.university_id === state.selectedUniversityId;
-      const priorityBadge = uni.is_default
-        ? `<span class="priority-tag">Asosiy (Farg'ona)</span>`
-        : "";
+      const cov = countUniversityCoverage(uni.university_id);
+      const roleTag = uni.is_default ? "Asosiy OTM" : "Farg'ona OTM";
       return `
         <button
           type="button"
@@ -75,9 +109,10 @@ function renderUniversities() {
         >
           <span class="uni-tab-top">
             <span class="uni-code">${escapeHtml(uni.short_code)}</span>
-            ${priorityBadge}
+            <span class="priority-tag">${escapeHtml(roleTag)}</span>
           </span>
           <span class="uni-name">${escapeHtml(uni.name_uz)}</span>
+          <span class="uni-coverage">${escapeHtml(cov.officialCount)}/${escapeHtml(totalSits)} rasmiy yo'riqnoma • ${escapeHtml(cov.sourceCount)} manba</span>
         </button>
       `;
     })
@@ -93,12 +128,17 @@ function renderUniversities() {
   const activeUni = state.bundle.universities.find(
     (u) => u.university_id === state.selectedUniversityId
   );
-  if (activeUni) {
+  if (activeUni && infoEl) {
     infoEl.innerHTML = `
-      <div><strong>Manzil:</strong> ${escapeHtml(activeUni.address_uz)}</div>
-      <div><strong>Telefon:</strong> ${escapeHtml((activeUni.phones || []).join(", "))}</div>
-      <div><strong>E-pochta:</strong> ${escapeHtml(activeUni.email)}</div>
-      <div><strong>Rasmiy sayt:</strong> <a href="${escapeHtml(activeUni.website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(activeUni.website)}</a></div>
+      <div class="widget-title">Tezkor rasmiy aloqa (${escapeHtml(activeUni.short_code)})</div>
+      <div class="contact-list">
+        <div><strong>Manzil:</strong> ${escapeHtml(activeUni.address_uz)}</div>
+        <div><strong>Telefon:</strong> ${escapeHtml((activeUni.phones || []).join(", "))}</div>
+        <div><strong>E-pochta:</strong> ${escapeHtml(activeUni.email)}</div>
+      </div>
+      <a class="contact-cta" href="${escapeHtml(activeUni.website)}" target="_blank" rel="noopener noreferrer">
+        Rasmiy saytga o'tish →
+      </a>
     `;
   }
 }
@@ -126,7 +166,7 @@ function renderSituations() {
   const filtered = getFilteredSituations();
 
   if (filtered.length === 0) {
-    listEl.innerHTML = `<p class="muted">So'rov bo'yicha vaziyat topilmadi.</p>`;
+    listEl.innerHTML = `<p class="muted" style="padding:14px;">So'rov bo'yicha vaziyat topilmadi.</p>`;
     return;
   }
 
@@ -140,6 +180,7 @@ function renderSituations() {
       const official = hasOfficialCoverage(state.selectedUniversityId, sit.situation_id);
       const badgeClass = official ? "official" : "general";
       const badgeLabel = official ? "Rasmiy" : "Umumiy";
+      const numLabel = String(sit.order).padStart(2, "0");
       return `
         <button
           type="button"
@@ -149,7 +190,7 @@ function renderSituations() {
           data-situation-id="${escapeHtml(sit.situation_id)}"
         >
           <span class="sit-row">
-            <span class="sit-title">${escapeHtml(sit.order)}. ${escapeHtml(sit.title_uz)}</span>
+            <span class="sit-title"><span class="sit-num">${escapeHtml(numLabel)}</span>${escapeHtml(sit.title_uz)}</span>
             <span class="mini-badge ${badgeClass}">${badgeLabel}</span>
           </span>
         </button>
@@ -168,10 +209,10 @@ function renderSituations() {
 
 function renderStatusBadge(reviewStatus) {
   if (reviewStatus === "review_required") {
-    return `<span class="badge badge-warning">Manba o'zgardi: qayta tekshiruv kutilmoqda</span>`;
+    return `<span class="badge badge-warning">Manba o'zgardi: tekshiruv kutilmoqda</span>`;
   }
   if (reviewStatus === "source_unavailable") {
-    return `<span class="badge badge-warning">Manba vaqtincha mavjud emas (oxirgi tasdiqlangan ma'lumot)</span>`;
+    return `<span class="badge badge-warning">Manba vaqtincha mavjud emas (oxirgi tasdiqlangan)</span>`;
   }
   return `<span class="badge badge-verified">Tasdiqlangan</span>`;
 }
@@ -199,22 +240,36 @@ function renderInstructionCard(inst, sourceMap) {
   }
 
   const stepsHtml = (inst.steps_uz || [])
-    .map((step) => `<li>${escapeHtml(step)}</li>`)
+    .map((step, idx) => {
+      const stepNum = String(idx + 1).padStart(2, "0");
+      return `
+        <li class="step-item">
+          <span class="step-num">${escapeHtml(stepNum)}</span>
+          <span class="step-text">${escapeHtml(step)}</span>
+        </li>
+      `;
+    })
     .join("");
 
   let sourcesHtml = "";
   if (!isGeneral && Array.isArray(inst.source_ids) && inst.source_ids.length > 0) {
-    const items = inst.source_ids
-      .map((sid) => sourceMap[sid])
-      .filter(Boolean)
+    const resolved = inst.source_ids.map((sid) => sourceMap[sid]).filter(Boolean);
+    const primaryUrl = resolved.length > 0 ? resolved[0].source_url : "";
+    const items = resolved
       .map(
         (src) =>
           `<li><a href="${escapeHtml(src.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.title)}</a> <span class="muted">(${escapeHtml(src.date_captured)})</span></li>`
       )
       .join("");
+    const ctaBtn = primaryUrl
+      ? `<a class="source-cta-btn" href="${escapeHtml(primaryUrl)}" target="_blank" rel="noopener noreferrer">Rasmiy sahifani ochish →</a>`
+      : "";
     sourcesHtml = `
       <div class="sources-box">
-        <strong>Rasmiy manbalar:</strong>
+        <div class="sources-box-head">
+          <strong>Rasmiy manbalar:</strong>
+          ${ctaBtn}
+        </div>
         <ul>${items}</ul>
       </div>
     `;
@@ -225,7 +280,7 @@ function renderInstructionCard(inst, sourceMap) {
     : "";
 
   return `
-    <article class="card guidance-card ${cardClass}">
+    <article class="panel guidance-card ${cardClass}">
       <div class="card-badges">
         ${typeBadge}
         ${renderStatusBadge(inst.review_status)}
@@ -233,7 +288,7 @@ function renderInstructionCard(inst, sourceMap) {
       ${statusBanner}
       <h3>${escapeHtml(inst.title_uz)}</h3>
       <p class="muted">${escapeHtml(inst.summary_uz)}</p>
-      <ol class="steps-list">${stepsHtml}</ol>
+      <ol class="steps-blocks">${stepsHtml}</ol>
       ${disclaimerHtml}
       ${sourcesHtml}
       <div class="meta-footer">
@@ -258,11 +313,9 @@ function renderGuidance() {
       (u) => u.university_id === state.selectedUniversityId
     );
     cards.push(`
-      <div class="card">
-        <p class="muted">
-          <strong>${escapeHtml(activeUni ? activeUni.name_uz : "")}</strong> uchun ushbu vaziyat bo'yicha alohida ochiq rasmiy yo'riqnoma sahifasi aniqlanmadi.
-          Quyida aniq belgilangan <strong>Umumiy tavsiya</strong> keltirilgan.
-        </p>
+      <div class="fallback-notice">
+        <strong>${escapeHtml(activeUni ? activeUni.name_uz : "")}</strong> uchun ushbu vaziyat bo'yicha alohida ochiq rasmiy yo'riqnoma sahifasi aniqlanmadi.
+        Quyida aniq belgilangan <strong>Umumiy tavsiya</strong> keltirilgan.
       </div>
     `);
   }
@@ -297,20 +350,58 @@ function renderUniversitySources() {
 }
 
 function renderAll() {
-  renderHeaderMeta();
+  renderTopMeta();
   renderUniversities();
   renderSituations();
   renderGuidance();
   renderUniversitySources();
 }
 
+function jumpToSituation(situationId) {
+  state.searchQuery = "";
+  const searchInput = document.getElementById("situation-search");
+  if (searchInput) searchInput.value = "";
+  state.selectedSituationId = situationId;
+  renderSituations();
+  renderGuidance();
+  const workspace = document.getElementById("portal-workspace");
+  if (workspace) workspace.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
 async function init() {
   const searchInput = document.getElementById("situation-search");
-  searchInput.addEventListener("input", (event) => {
-    state.searchQuery = event.target.value;
-    renderSituations();
-    renderGuidance();
+  const searchForm = document.getElementById("hero-search-form");
+
+  if (searchInput) {
+    searchInput.addEventListener("input", (event) => {
+      state.searchQuery = event.target.value;
+      renderSituations();
+      renderGuidance();
+    });
+  }
+
+  if (searchForm) {
+    searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      state.searchQuery = searchInput ? searchInput.value : "";
+      renderSituations();
+      renderGuidance();
+      const workspace = document.getElementById("portal-workspace");
+      if (workspace) workspace.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  document.querySelectorAll("[data-quick-sit]").forEach((btn) => {
+    btn.addEventListener("click", () => jumpToSituation(btn.dataset.quickSit));
   });
+
+  const headerCta = document.getElementById("header-cta");
+  if (headerCta) {
+    headerCta.addEventListener("click", (event) => {
+      event.preventDefault();
+      jumpToSituation("admission");
+    });
+  }
 
   try {
     const response = await fetch("data/published_guide.json", { cache: "no-store" });
@@ -327,7 +418,7 @@ async function init() {
     renderAll();
   } catch (err) {
     document.getElementById("guidance-content").innerHTML = `
-      <div class="card">
+      <div class="panel empty-state">
         <h3>Ma'lumotlarni yuklashda xatolik yuz berdi</h3>
         <p class="muted">Statik ma'lumotlar fayli (<code>data/published_guide.json</code>) topilmadi: ${escapeHtml(err.message)}</p>
       </div>

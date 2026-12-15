@@ -17,7 +17,7 @@ Author: Sarvar ANVAROV (Study Agreement `26-1220`).
 - **10 Common Student Situations:** Structured Uzbek-language step-by-step guidance prioritizing the selected university's verified official instructions (with direct source URLs and verification dates) and clearly separating general recommendations (`Umumiy tavsiya`).
 - **Zero Generative AI at the Point of Use:** Deterministic knowledge base routing and Uzbek keyword filtering with no runtime LLM calls.
 - **Automated Monitoring & Pre-Publication Review Gating:** Python monitoring script (`src/univer_guide/`) extracts normalized main content, filters volatile HTML noise (clocks, counters, CSRF tokens, footers), protects factual entities (dates, phone numbers, emails, fees), logs failed checks, retains last-known-good snapshots during source failures, and flags affected instructions as `review_required` prior to publication.
-- **GitHub Pages + GitHub Actions Automation:** Static frontend (`web/`, styled with the `rnu.uz` corporate institutional palette) deployed to GitHub Pages alongside nightly scheduled monitoring (`monitor.yml`, `0 22 * * *` UTC = 03:00 Fergana time), automatic Pages refresh via `workflow_run`, and continuous integration tests (`ci.yml`).
+- **GitHub Pages + GitHub Actions Automation:** Static frontend (`web/`, styled as a 3-column rectangular information portal with an independent emerald-slate and amber palette) deployed to GitHub Pages alongside nightly scheduled monitoring (`monitor.yml`, `0 22 * * *` UTC = 03:00 Fergana time), automatic Pages refresh via `workflow_run`, and continuous integration tests (`ci.yml`).
 
 ---
 
