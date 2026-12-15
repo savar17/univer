@@ -1,5 +1,22 @@
 {
-  "updated_at": "2026-12-15T20:38:51Z",
-  "pending_count": 0,
-  "items": []
+  "updated_at": "2026-12-15T22:09:38Z",
+  "pending_count": 1,
+  "items": [
+    {
+      "source_id": "src_rnu_programmes",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.uz/programmes/bachelor-degree/",
+      "detected_at": "2026-12-15T22:09:38Z",
+      "reason": "substantive_text_changed",
+      "changed_tokens": 97,
+      "similarity_ratio": 0.6347,
+      "entity_changes": {},
+      "diff_preview": "--- previous_verified\n+++ fetched_candidate\n@@ -1,9 +1,12 @@\n Navigate\n+Bachelor degree\n+Home\n Programmes\n Home\n-Home\n Programmes\n-Programmes\n-Bachelor programmes\n-Master programmes\n+Bachelor degree\n+Bachelor degree\n+Embark on your professional journey with Riga Nordic University in Uzbekistan’s Bachelor programmes – designed to give you an excellent start for a successful future. Our curriculum combines in-demand knowledge in",
+      "affected_instructions": [
+        "inst_rnu_admission",
+        "inst_rnu_mobility"
+      ],
+      "action_required": "Review official source change and approve updated instruction before publishing."
+    }
+  ]
 }

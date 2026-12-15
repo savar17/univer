@@ -1,0 +1,15 @@
+{
+  "source_id": "src_fdu_fakultetlar",
+  "last_good_checked_at": "2026-12-15T22:09:38Z",
+  "raw_sha256": "b2bb195d1b56625ca8938a073a2c437cfefd8d29ae0f8425cc048f47de9db04d",
+  "normalized_sha256": "4778b1b790c91e53dec462f168870e26cd584507e9e04efb12cca3d74f2f9136",
+  "normalized_text": "Maxsus imkoniyatlar\nEkran o‘lchami:\nrange-input-value\n0 %\nShrift o‘lchami:\nrange-input-value\n0 %\nStandart sozlamalarga qaytarish\nuz\nFakultetlar\nFilologiya fakulteti\nFizika-matematika fakulteti\nTarix fakulteti\nChet tillari fakulteti\nHarbiy ta'lim fakulteti\nIqtisodiyot fakulteti\nPedagogika-psixologiya va san`atshunoslik fakulteti\nTabiiy fanlar va agrar qo‘shma fakulteti\nJismoniy madaniyat va sport faoliyati fakulteti\nHuquqshunoslik fakulteti",
+  "word_count": 49,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "body"
+}

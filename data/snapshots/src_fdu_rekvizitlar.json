@@ -1,0 +1,22 @@
+{
+  "source_id": "src_fdu_rekvizitlar",
+  "last_good_checked_at": "2026-12-15T22:09:38Z",
+  "raw_sha256": "f6013bf04cbd67f96e009d0afb57d548135f5a5372bbcbc323fd788609a10451",
+  "normalized_sha256": "26d0fc0730915edae7dff283414b38b9615952adbeca687f8bab9afaf5b046e3",
+  "normalized_text": "Maxsus imkoniyatlar\nEkran o‘lchami:\nrange-input-value\n0 %\nShrift o‘lchami:\nrange-input-value\n0 %\nStandart sozlamalarga qaytarish\nuz\nDushanbadan shanba kunigacha ish kuni\nManzil\n150100, Farg`ona shahri, Murabbiylar ko`chasi, 19-uy.\nTelefon\n(+99873) 244-44-02\nFaks\n(+99873) 244-44-93\nH/r\n400910860304017094100350001\nSTIR\n201133366 MFO: 00014\nE-mail\nfardu_info@umail.uz",
+  "word_count": 42,
+  "factual_entities": {
+    "phones": [
+      "+99873) 244-44-02",
+      "+99873) 244-44-93",
+      "017094100350",
+      "400910860304"
+    ],
+    "emails": [
+      "fardu_info@umail.uz"
+    ],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "body"
+}

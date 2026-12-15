@@ -1,0 +1,15 @@
+{
+  "source_id": "src_fstu_fakultetlar",
+  "last_good_checked_at": "2026-12-15T22:09:38Z",
+  "raw_sha256": "225a8aee91ce1b396e08d96aa4428201042d2c7e59e44a1965a2579dc56fbb8b",
+  "normalized_sha256": "ec310397706773f06bb4c70cd462af71858158bdb0cade87553af470c3cb04e8",
+  "normalized_text": "Fakultetlar\nBosh sahifa\nBarcha yangiliklar\nFakultetlar\nMexanika va yengil sanoat muhandisligi fakulteti\nMashinasozlik texnologiyasi kafedrasi\nTadbiqiy mexanika kafedrasi\nTexnologik mashinalar va jihozlar kafedrasi\nTransport vositalari muhandisligi kafedrasi\nYengil sanoat muhandisligi kafedrasi\nEnergetika muhandisligi fakulteti\nElektr energetikasi kafedrasi\nEnergetika muhandisligi kafedrasi\nElektronika va asbobsozlik kafedrasi\nFizika kafedrasi\nKimyo muhandisligi fakulteti\nKimyo muhandisligi kafedrasi\nOziq-ovqat texnologiyasi va xavfsizligi kafedrasi\nNeft va neft-gazni qayta ishlash kafedrasi\nArxitektura va qurilish fakulteti\nQurilish muhandisligi kafedrasi\nMuhandislik kommunikatsiyalari qurilishi va montaji kafedrasi\nGeodeziya, kartografiya va kadastr kafedrasi\nArxitektura va kompyuter grafikasi kafedrasi\nQurilish materiallari va buyummlari kafedrasi\nIshlab chiqarishda boshqaruv fakulteti\nIqtisodiyot kafedrasi\nMenejment va marketing kafedrasi\nMoliya va buxgalteriya hisobi kafedrasi\nOliy matematika kafedrasi\nAxborot texnologiyalari va suniy intelekt fakulteti\nKompyuter muhandisligi va sun’iy intellekt kafedrasi\nAxborot tizimlari va texnologiyalari kafedrasi\n“Ijtimoiy fanlar va sport” kafedrasi\nTelekomunikatsiya va kiberxafsizlik fakulteti\nDasturiy injiniring va kiberxavfsizlik kafedrasi\nTelekommunikatsiya muhandisligi kafedrasi\nO’zbek tili va tillarni o‘rgatish kafedrasi\nQidiruv\nTezkor havolalar\nFakultetlar\nKafedralar\nMarkaz va bo'limlar\nMe'yoriy hujjatlar\nAxborot\nIlm fan 2022\nInteraktiv xizmatlar\nTalabalar turar joyi uchun ariza berish\nFoydali havolalar\nFarg'ona davlat texnika universiteti\nYagona interaktiv xizmatlar\nZiyonet\nO'zbekiston Respublikasi Qonun xujjatlari ma'lumotlari milliy bazasi\nO‘zbekiston respublikasi oliy ta’lim, fan va innovatsiyalar vazirligi\nO'zbekiston Respublikasi Hukumat portali",
+  "word_count": 200,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "body"
+}

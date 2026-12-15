@@ -1,0 +1,15 @@
+{
+  "source_id": "src_fstu_bakalavr",
+  "last_good_checked_at": "2026-12-15T22:09:38Z",
+  "raw_sha256": "7bd9133fea01ad5e3b32f69d44f7c143cb589063575a0354acf9c4cc08428733",
+  "normalized_sha256": "939e9832ad7489bd4fb9caf6b19ba4a46d5c12d209a983e80d11f04b14882d49",
+  "normalized_text": "Bakalavr bosqichi yoʻnalishlari\nBosh sahifa\nBarcha yangiliklar\nBakalavr bosqichi yoʻnalishlari\nBakalavriatining kunduzgi taʼlim shakli boʻyicha\nBakalavriatining masofaviy taʼlim shakli boʻyicha\nBakalavriatining kechki taʼlim shakli boʻyicha\nQidiruv\nTezkor havolalar\nFakultetlar\nKafedralar\nMarkaz va bo'limlar\nMe'yoriy hujjatlar\nAxborot\nIlm fan 2022\nInteraktiv xizmatlar\nTalabalar turar joyi uchun ariza berish\nFoydali havolalar\nFarg'ona davlat texnika universiteti\nYagona interaktiv xizmatlar\nZiyonet\nO'zbekiston Respublikasi Qonun xujjatlari ma'lumotlari milliy bazasi\nO‘zbekiston respublikasi oliy ta’lim, fan va innovatsiyalar vazirligi\nO'zbekiston Respublikasi Hukumat portali",
+  "word_count": 76,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "body"
+}

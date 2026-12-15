@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:22:07Z",
+  "generated_at": "2026-12-15T22:10:49Z",
   "validation_metrics": {
     "universities_count": 3,
     "situations_count": 10,
@@ -12,14 +12,14 @@
     "general_labelled_count": 10
   },
   "monitor_summary": {
-    "total_checked": 26,
-    "unchanged": 0,
-    "baseline_initialized": 16,
-    "changed_flagged": 0,
-    "failed": 10,
+    "total_checked": 30,
+    "unchanged": 14,
+    "baseline_initialized": 13,
+    "changed_flagged": 1,
+    "failed": 2,
     "last_good_retained_on_failure": 0
   },
-  "monitor_checked_at": "2026-12-15T20:38:51Z",
+  "monitor_checked_at": "2026-12-15T22:09:38Z",
   "monitor_run_mode": "live_http",
   "universities": [
     {
@@ -859,7 +859,7 @@
         "src_rnu_accreditation"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "verified"
+      "review_status": "review_required"
     },
     {
       "instruction_id": "inst_rnu_tuition",
@@ -959,7 +959,7 @@
         "src_rnu_programmes"
       ],
       "last_verified_at": "2026-12-14",
-      "review_status": "verified"
+      "review_status": "review_required"
     },
     {
       "instruction_id": "inst_rnu_scholarships",
@@ -1059,7 +1059,7 @@
         "src_fdu_rekvizitlar"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "inst_fersu_schedule",
@@ -1078,7 +1078,7 @@
         "src_fdu_bakalavriat"
       ],
       "last_verified_at": "2026-12-14",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "inst_fersu_certificates",
@@ -1097,7 +1097,7 @@
         "src_fdu_rahbariyat"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "inst_fersu_dormitory",
@@ -1154,7 +1154,7 @@
         "src_fdu_home"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "inst_fstu_admission",
@@ -1172,7 +1172,7 @@
         "src_fstu_bakalavr"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "inst_fstu_schedule",
@@ -1210,7 +1210,7 @@
         "src_fstu_fakultetlar"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "inst_fstu_dormitory",
@@ -1247,7 +1247,7 @@
         "src_fstu_kutubxona"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "inst_fstu_contacts",
@@ -1267,7 +1267,7 @@
         "src_fstu_fakultetlar"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "source_unavailable"
+      "review_status": "verified"
     },
     {
       "instruction_id": "gen_admission",

@@ -1,0 +1,15 @@
+{
+  "source_id": "src_fdu_bakalavriat",
+  "last_good_checked_at": "2026-12-15T22:09:38Z",
+  "raw_sha256": "fccc194a29cf74c2600b176c7a41c99a6196cef66469bf9c4f5508ed49b33734",
+  "normalized_sha256": "7511d8b4f2433c278915149d04317840e1a5ee428eef8c35402c86eefb1c6dff",
+  "normalized_text": "Kontrakt to`lovi narxlari",
+  "word_count": 3,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}

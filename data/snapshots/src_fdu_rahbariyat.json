@@ -1,0 +1,22 @@
+{
+  "source_id": "src_fdu_rahbariyat",
+  "last_good_checked_at": "2026-12-15T22:09:38Z",
+  "raw_sha256": "6e560f635ebca589b4d718a2d11cb8ac9ef0d3b6d1a74f74ebcdaa391730e3c6",
+  "normalized_sha256": "d81dad0fef25200284313173dbc42cc474c96c9d5c9f4e311f9ae41d25597846",
+  "normalized_text": "Maxsus imkoniyatlar\nEkran o‘lchami:\nrange-input-value\n0 %\nShrift o‘lchami:\nrange-input-value\n0 %\nStandart sozlamalarga qaytarish\nuz\nBahodirjon Shermuhammadovich Shermuhammadov\nPedagogika fanlari doktori, Professor\nUniversitet rektori\nQabul kunlari:\nHar kuni,\n(73) 244-44-02\nFaks:\n(73) 244-44-93\nE-mail:\nfardu_info@umail.uz\nUbaydullayev Raximjon Murodilovich\nPedagogika fanlari bo'yicha falsafa doktori (PhD)\nYoshlar masalalari va ma'naviy-ma'rifiy ishlar bo'yicha birinchi prorektor\nQabul kunlari:\nHaftaning har seshanba kuni\n(73) 243-12-45\nE-mail:\nfdu_yibprorektor@fdu.uz\nShuxratov Sharof Shuxratovich\nTexnika fanlari bo’yicha falsafa doktori (PhD), Dotsent\nO‘quv ishlari bo‘yicha prorektor\nQabul kunlari:\nHaftaning har chorshanba kuni ( - )\nTelefon:\n(73) 244-44-80\nE-mail:\nfdu_uibprorektor@fdu.uz\nAhmadaliyev Yusufjon Ismoilovich\nGeografiya fanlari doktori, Professor\nIlmiy ishlar va innovatsiyalar bo‘yicha prorektor\nQabul kunlari:\nHaftaning har kuni - Telefon:\n(73) 243-05-56\nE-mail:\nfdu_iibprorektor@fdu.uz\nOtaqulov Pozil Sobirovich\nGeografiya fanlari bo’yicha falsafa doktori (PhD), Dotsent\nMoliya-iqtisod ishlari bo‘yicha prorektor\nQabul kunlari:\nhaftaning har payshanba kuni ( - )\nTelefon:\n(73) 244-44-58\nE-mail:\notaqulov@pf.fdu.uz\nBazarbayeva Azizaxon Shokirovna\nPedagogika fanlari bo’yicha falsafa doktori (PhD), Dotsent\nXalqaro xamkorlik bo`yicha prorektor\nQabul kunlari:\nhaftaning har payshanba kuni ( - )\nTelefon:\n(73) 244-67-37\nE-mail:\nbazarbayeva@fdu.uz",
+  "word_count": 171,
+  "factual_entities": {
+    "phones": [],
+    "emails": [
+      "bazarbayeva@fdu.uz",
+      "fardu_info@umail.uz",
+      "fdu_iibprorektor@fdu.uz",
+      "fdu_uibprorektor@fdu.uz",
+      "fdu_yibprorektor@fdu.uz",
+      "otaqulov@pf.fdu.uz"
+    ],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "body"
+}

@@ -1,0 +1,15 @@
+{
+  "source_id": "src_rnu_accreditation",
+  "last_good_checked_at": "2026-12-15T22:09:38Z",
+  "raw_sha256": "7dbfd5d29637315a0ac762011c3c64370d3c9978775d1dca6ef9c446174155ef",
+  "normalized_sha256": "bc168e9a69fde9b4ea3664f86e319d7de7b36ed7469f03e9eac033b9dbb7a8eb",
+  "normalized_text": "Navigate\nInternational accreditation\nHome\nRiga Nordic University in Uzbekistan\nHome\nRiga Nordic University in Uzbekistan\nInternational accreditation\nInternational accreditation\nAt Riga Nordic University in Uzbekistan, students earn\ninternational diplomas accredited by the European Union\n, giving their education global recognition and value. This prestigious accreditation provides\nadditional recognition\nand opens doors to\nexcellent career opportunities\nin both business and technology sectors. With this qualification, our graduates gain not only professional skills but also the\nwings for the future\n, empowering them to succeed anywhere in the world.",
+  "word_count": 87,
+  "factual_entities": {
+    "phones": [],
+    "emails": [],
+    "dates": [],
+    "fees": []
+  },
+  "used_selector": "main"
+}
