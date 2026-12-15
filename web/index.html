@@ -4,32 +4,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Talaba Yordamchi — Farg'ona OTMlari uchun rasmiy manbali yo'riqnoma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Overpass:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <div>
-        <p class="eyebrow">Farg'ona oliy ta'lim muassasalari • Rasmiy manbalar nazorati bilan</p>
+      <div class="brand-block">
+        <p class="eyebrow">Farg'ona oliy ta'lim muassasalari | Rasmiy manbalar monitoringi</p>
         <h1>Talaba Yordamchi</h1>
         <p class="subtitle">
-          Talabalar uchun kundalik vaziyatlar bo'yicha bosqichma-bosqich qo'llanma.
-          Barcha rasmiy yo'riqnomalar ochiq universitet sahifalariga bog'langan va avtomatik monitoring qilinadi.
+          Talabalar uchun kundalik vaziyatlar bo'yicha rasmiy manbalarga asoslangan bosqichma-bosqich qo'llanma.
         </p>
       </div>
       <div class="header-meta" id="monitor-meta" aria-live="polite">
-        <span class="meta-pill">Yuklanmoqda...</span>
+        <span class="meta-item">Yuklanmoqda...</span>
       </div>
     </div>
   </header>
 
   <main class="container main-layout">
-    <section class="card selector-section" aria-labelledby="uni-heading">
-      <div class="section-head">
-        <div>
-          <h2 id="uni-heading">1. Universitetingizni tanlang</h2>
-          <p class="muted">Tanlangan universitetning rasmiy yo'riqnomalari ustuvor tartibda ko'rsatiladi.</p>
-        </div>
+    <section class="panel selector-section" aria-labelledby="uni-heading">
+      <div class="panel-header">
+        <h2 id="uni-heading">1. Oliy ta'lim muassasasini tanlang</h2>
+        <p class="muted">Tanlangan universitetning rasmiy yo'riqnomalari ustuvor tartibda ko'rsatiladi.</p>
       </div>
 
       <div id="university-tabs" class="uni-tabs" role="tablist" aria-label="Farg'ona universitetlari"></div>
@@ -37,14 +37,16 @@
     </section>
 
     <section class="workspace-grid">
-      <aside class="card situations-panel" aria-labelledby="sit-heading">
-        <h2 id="sit-heading">2. Vaziyatni tanlang</h2>
+      <aside class="panel situations-panel" aria-labelledby="sit-heading">
+        <div class="panel-header">
+          <h2 id="sit-heading">2. Talaba vaziyatlari</h2>
+        </div>
         <div class="search-box">
           <label for="situation-search" class="sr-only">Vaziyat bo'yicha qidirish</label>
           <input
             id="situation-search"
             type="search"
-            placeholder="Masalan: shartnoma, qabul, yotoqxona, HEMIS..."
+            placeholder="Qidirish: shartnoma, qabul, yotoqxona, HEMIS..."
             autocomplete="off"
           />
         </div>
@@ -53,11 +55,11 @@
 
       <section class="guidance-panel" aria-live="polite">
         <div id="guidance-content" class="guidance-stack">
-          <div class="card empty-state">Ma'lumotlar yuklanmoqda...</div>
+          <div class="panel empty-state">Ma'lumotlar yuklanmoqda...</div>
         </div>
 
-        <details class="card sources-drawer">
-          <summary>Tanlangan universitetning kuzatilayotgan rasmiy sahifalari (<span id="uni-source-count">0</span>)</summary>
+        <details class="panel sources-drawer">
+          <summary>Kuzatilayotgan rasmiy sahifalar ro'yxati (<span id="uni-source-count">0</span>)</summary>
           <div id="uni-sources-list" class="sources-list"></div>
         </details>
       </section>
@@ -67,11 +69,11 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>
-        <strong>Eslatma:</strong> Ushbu tizim foydalanuvchi so'rovi vaqtida generativ sun'iy intellektdan foydalanmaydi.
-        Har bir rasmiy yo'riqnoma manba havolasi va tekshirilgan sana bilan ko'rsatiladi; rasmiy sahifa mavjud bo'lmagan holatlarda aniq belgilangan <em>Umumiy tavsiya</em> taqdim etiladi.
+        <strong>Ma'lumot manbalari va shaffoflik:</strong> Ushbu tizim so'rov vaqtida generativ sun'iy intellektdan foydalanmaydi.
+        Har bir rasmiy yo'riqnoma ochiq universitet sahifasiga havola va tekshirilgan sana bilan ko'rsatiladi; rasmiy sahifa mavjud bo'lmagan holatlarda aniq belgilangan <em>Umumiy tavsiya</em> taqdim etiladi.
       </p>
       <p class="footer-small">
-        RNU Bachelor Thesis Prototype (42484 Information Systems) • GitHub Pages &amp; GitHub Actions
+        Riga Nordic University (42484 Information Systems) | GitHub Pages &amp; GitHub Actions
       </p>
     </div>
   </footer>
