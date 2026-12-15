@@ -1,0 +1,291 @@
+{
+  "n_trials_total": 24,
+  "n_fault_trials": 22,
+  "n_control_trials": 2,
+  "overall_pass_rate": {
+    "rate": 1.0,
+    "ci_low": 0.862,
+    "ci_high": 1.0
+  },
+  "fault_detection_and_categorization_rate": {
+    "rate": 1.0,
+    "ci_low": 0.8513,
+    "ci_high": 1.0
+  },
+  "last_good_snapshot_retention_rate": {
+    "rate": 1.0,
+    "ci_low": 0.8513,
+    "ci_high": 1.0
+  },
+  "latency_ms": {
+    "min": 3.92,
+    "median": 4.6,
+    "max": 2051.14
+  },
+  "trials": [
+    {
+      "trial_id": "FT-01",
+      "is_fault": true,
+      "expected_error": "http_404",
+      "actual_status": "failed",
+      "actual_error": "http_404",
+      "http_status": 404,
+      "latency_ms": 6.08,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-02",
+      "is_fault": true,
+      "expected_error": "http_404",
+      "actual_status": "failed",
+      "actual_error": "http_404",
+      "http_status": 404,
+      "latency_ms": 14.2,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-03",
+      "is_fault": true,
+      "expected_error": "http_404",
+      "actual_status": "failed",
+      "actual_error": "http_404",
+      "http_status": 404,
+      "latency_ms": 4.41,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-04",
+      "is_fault": true,
+      "expected_error": "http_404",
+      "actual_status": "failed",
+      "actual_error": "http_404",
+      "http_status": 404,
+      "latency_ms": 4.49,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-05",
+      "is_fault": true,
+      "expected_error": "http_4xx",
+      "actual_status": "failed",
+      "actual_error": "http_4xx",
+      "http_status": 403,
+      "latency_ms": 3.99,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-06",
+      "is_fault": true,
+      "expected_error": "http_4xx",
+      "actual_status": "failed",
+      "actual_error": "http_4xx",
+      "http_status": 403,
+      "latency_ms": 5.3,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-07",
+      "is_fault": true,
+      "expected_error": "http_5xx",
+      "actual_status": "failed",
+      "actual_error": "http_5xx",
+      "http_status": 500,
+      "latency_ms": 15.9,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-08",
+      "is_fault": true,
+      "expected_error": "http_5xx",
+      "actual_status": "failed",
+      "actual_error": "http_5xx",
+      "http_status": 502,
+      "latency_ms": 4.02,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-09",
+      "is_fault": true,
+      "expected_error": "http_5xx",
+      "actual_status": "failed",
+      "actual_error": "http_5xx",
+      "http_status": 503,
+      "latency_ms": 3.92,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-10",
+      "is_fault": true,
+      "expected_error": "http_5xx",
+      "actual_status": "failed",
+      "actual_error": "http_5xx",
+      "http_status": 503,
+      "latency_ms": 4.5,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-11",
+      "is_fault": true,
+      "expected_error": "timeout",
+      "actual_status": "failed",
+      "actual_error": "timeout",
+      "http_status": "NA",
+      "latency_ms": 266.47,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-12",
+      "is_fault": true,
+      "expected_error": "timeout",
+      "actual_status": "failed",
+      "actual_error": "timeout",
+      "http_status": "NA",
+      "latency_ms": 266.77,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-13",
+      "is_fault": true,
+      "expected_error": "timeout",
+      "actual_status": "failed",
+      "actual_error": "timeout",
+      "http_status": "NA",
+      "latency_ms": 265.98,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-14",
+      "is_fault": true,
+      "expected_error": "connection_error",
+      "actual_status": "failed",
+      "actual_error": "connection_error",
+      "http_status": "NA",
+      "latency_ms": 2051.14,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-15",
+      "is_fault": true,
+      "expected_error": "connection_error",
+      "actual_status": "failed",
+      "actual_error": "connection_error",
+      "http_status": "NA",
+      "latency_ms": 2039.28,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-16",
+      "is_fault": true,
+      "expected_error": "empty_content",
+      "actual_status": "failed",
+      "actual_error": "empty_content",
+      "http_status": 200,
+      "latency_ms": 5.03,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-17",
+      "is_fault": true,
+      "expected_error": "empty_content",
+      "actual_status": "failed",
+      "actual_error": "empty_content",
+      "http_status": 200,
+      "latency_ms": 4.24,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-18",
+      "is_fault": true,
+      "expected_error": "empty_content",
+      "actual_status": "failed",
+      "actual_error": "empty_content",
+      "http_status": 200,
+      "latency_ms": 4.04,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-19",
+      "is_fault": true,
+      "expected_error": "malformed_html",
+      "actual_status": "failed",
+      "actual_error": "malformed_html",
+      "http_status": 200,
+      "latency_ms": 4.2,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-20",
+      "is_fault": true,
+      "expected_error": "malformed_html",
+      "actual_status": "failed",
+      "actual_error": "malformed_html",
+      "http_status": 200,
+      "latency_ms": 4.17,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-21",
+      "is_fault": true,
+      "expected_error": "non_html_content",
+      "actual_status": "failed",
+      "actual_error": "non_html_content",
+      "http_status": 200,
+      "latency_ms": 4.7,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-22",
+      "is_fault": true,
+      "expected_error": "non_html_content",
+      "actual_status": "failed",
+      "actual_error": "non_html_content",
+      "http_status": 200,
+      "latency_ms": 3.98,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-23",
+      "is_fault": false,
+      "expected_error": "healthy_control",
+      "actual_status": "unchanged",
+      "actual_error": "none",
+      "http_status": 200,
+      "latency_ms": 4.7,
+      "snapshot_retained": true,
+      "passed": true
+    },
+    {
+      "trial_id": "FT-24",
+      "is_fault": false,
+      "expected_error": "healthy_control",
+      "actual_status": "unchanged",
+      "actual_error": "none",
+      "http_status": 200,
+      "latency_ms": 4.41,
+      "snapshot_retained": true,
+      "passed": true
+    }
+  ]
+}

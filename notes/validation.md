@@ -1,0 +1,45 @@
+# Executed Validation & Evaluation Summary
+
+- **Execution Date:** `2026-12-14`
+- **Python Runtime:** `Python 3.14.6` (local verification); GitHub Actions CI configured with `Python 3.13` for mature `lxml` binary wheel availability.
+- **Automated Verification Suite (`tests/`):** `14 / 14` tests PASSED (`0.77 s`) via `python -m unittest discover -s tests -v`.
+- **Schema & Traceability Validator (`univer_guide.cli validate`):** `valid = true`, `0` errors (`3` Fergana universities, `10` situations, `26` verified official sources, `22` official instructions with `100.0%` source-reference completeness, `10` clearly labelled general recommendations).
+
+---
+
+## 1. Predefined Student Scenarios & Traceability (`results/scenario_eval.json`, `N = 36`)
+- **Correct scenario routing:** `36 / 36` (**100.0%**, 95% Wilson CI `[90.36%, 100.00%]`).
+  - Matrix navigation (`3 universities x 10 situations`): `22` prioritized university-specific official routes + `8` clearly labelled general-recommendation fallback routes (`0` cross-university leaks).
+  - Uzbek keyword search & default-university routing: `6 / 6` passed (RNU Fergana Branch correctly selected by default).
+- **Source-reference completeness:** `22 / 22` official instructions (**100.0%**, 95% Wilson CI `[85.13%, 100.00%]`) carry valid `source_url`, `source_type`, `date_captured`, and `last_verified_at`.
+
+---
+
+## 2. Controlled Change-Detection & Threshold Sensitivity (`results/change_detection_eval.json`, `N = 60`)
+
+| Configuration | TP | FP | TN | FN | Precision (95% CI) | Recall (95% CI) | F1 | False-Alert Rate | Accuracy (95% CI) | McNemar `p` vs Baseline |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Baseline A: Raw HTML SHA-256 | 30 | 30 | 0 | 0 | 0.500 (0.377-0.623) | 1.000 (0.887-1.000) | 0.667 | 1.000 | 0.500 (0.377-0.623) | Reference |
+| Normalized, No Entity Guard (`t=3`) | 13 | 0 | 30 | 17 | 1.000 (0.772-1.000) | 0.433 (0.274-0.608) | 0.605 | 0.000 | 0.717 (0.592-0.815) | `0.0789` (n.s.) |
+| Normalized + Entity Guard (`t=1`) | 30 | 4 | 26 | 0 | 0.882 (0.734-0.953) | 1.000 (0.887-1.000) | 0.938 | 0.133 | 0.933 (0.841-0.974) | `3.00e-08` |
+| **Proposed Default: Normalized + Entity Guard (`t=3`)** | **26** | **0** | **30** | **4** | **1.000 (0.871-1.000)** | **0.867 (0.703-0.947)** | **0.929** | **0.000** | **0.933 (0.841-0.974)** | **`6.16e-06`** |
+| Normalized + Entity Guard (`t=5`) | 23 | 0 | 30 | 7 | 1.000 (0.857-1.000) | 0.767 (0.591-0.882) | 0.868 | 0.000 | 0.883 (0.778-0.942) | `1.91e-04` |
+| Normalized + Entity Guard (`t=10`) | 21 | 0 | 30 | 9 | 1.000 (0.845-1.000) | 0.700 (0.521-0.833) | 0.824 | 0.000 | 0.850 (0.739-0.919) | `1.07e-03` |
+
+### Key Analytical Findings & Honest Limitations
+1. **Noise Reduction:** Baseline raw-HTML hashing produced a `100.0%` false-alert rate (`30/30`) on dynamic university templates (live clocks, visitor counters, CSRF tokens, news tickers, markup tweaks). Proposed Detector B (`t=3`, Entity Guard) reduced false alerts to `0.0%` (`0/30`, McNemar exact `p = 6.16e-06`).
+2. **Ablation Effect of Factual-Entity Guard:** Removing the Entity Guard at `t=3` caused Recall to drop by `43.3` percentage points (`0.867` to `0.433`) because critical deadline, phone, email, and fee updates often alter only 1-2 tokens.
+3. **Error Analysis of the 4 Missed Changes (FN = 4):** All 4 false negatives at `t=3` belong to the intentional `subtle_single_word_policy_flip` category (1-word non-entity reversals such as `"majburiy"` to `"ixtiyoriy"`). Lowering the threshold to `t=1` recovers all 4 cases (`Recall = 1.000`), at the cost of `13.3%` false alerts (`4/30`) from 1-token in-main UI label shifts (`Sahifa 1` -> `Sahifa 2`, `Print` -> `Chop`). This defines the exact precision-recall switch-point (`t = 1` vs `t = 2..3`).
+
+---
+
+## 3. Controlled Fault-Injection & Snapshot Retention (`results/failure_eval.json`, `N = 24`)
+- **Overall trial pass rate:** `24 / 24` (**100.0%**, 95% Wilson CI `[86.20%, 100.00%]`).
+- **Fault detection & exact categorization (`n = 22` faults):** `22 / 22` (**100.0%**, 95% Wilson CI `[85.13%, 100.00%]`) across HTTP 404, 403, 500, 502, 503, read timeout, TCP connection refused, empty response body, malformed non-HTML text, and binary PDF content-type responses.
+- **Last-known-good snapshot retention on failure:** `22 / 22` (**100.0%**, 95% Wilson CI `[85.13%, 100.00%]`) with zero corruption of verified snapshots or published instructions.
+- **Observed local HTTP latency range:** `min = 3.92 ms`, `median = 4.60 ms`, `max = 2051.14 ms`.
+
+---
+
+## 4. Pending Live GitHub Actions Verification
+Live scheduled HTTP monitoring of the 26 `.uz` and `.lv` URLs (`monitor.yml`) and live GitHub Pages deployment (`deploy-pages.yml`) execute on GitHub Actions once deployed to `main`. Any live endpoint timeouts, redirects, or anti-bot responses observed in GitHub Actions logs will be appended here and analyzed in Chapter 4.

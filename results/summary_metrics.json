@@ -1,0 +1,111 @@
+{
+  "scenarios": {
+    "n_scenarios": 36,
+    "n_passed": 36,
+    "routing_accuracy": {
+      "rate": 1.0,
+      "ci_low": 0.9036,
+      "ci_high": 1.0
+    },
+    "source_reference_completeness": {
+      "rate": 1.0,
+      "ci_low": 0.8513,
+      "ci_high": 1.0
+    }
+  },
+  "change_detection": {
+    "n_pairs": 60,
+    "baseline_raw_html": {
+      "n_total": 60,
+      "tp": 30,
+      "fp": 30,
+      "tn": 0,
+      "fn": 0,
+      "precision": {
+        "rate": 0.5,
+        "ci_low": 0.3774,
+        "ci_high": 0.6226
+      },
+      "recall": {
+        "rate": 1.0,
+        "ci_low": 0.8865,
+        "ci_high": 1.0
+      },
+      "f1": 0.6667,
+      "false_alert_rate": {
+        "rate": 1.0,
+        "ci_low": 0.8865,
+        "ci_high": 1.0
+      },
+      "missed_change_rate": {
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1135
+      },
+      "accuracy": {
+        "rate": 0.5,
+        "ci_low": 0.3774,
+        "ci_high": 0.6226
+      }
+    },
+    "proposed_default_t3_entity_guard": {
+      "n_total": 60,
+      "tp": 26,
+      "fp": 0,
+      "tn": 30,
+      "fn": 4,
+      "precision": {
+        "rate": 1.0,
+        "ci_low": 0.8713,
+        "ci_high": 1.0
+      },
+      "recall": {
+        "rate": 0.8667,
+        "ci_low": 0.7032,
+        "ci_high": 0.9469
+      },
+      "f1": 0.9286,
+      "false_alert_rate": {
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1135
+      },
+      "missed_change_rate": {
+        "rate": 0.1333,
+        "ci_low": 0.0531,
+        "ci_high": 0.2968
+      },
+      "accuracy": {
+        "rate": 0.9333,
+        "ci_low": 0.8407,
+        "ci_high": 0.9738
+      },
+      "min_changed_tokens": 3,
+      "use_entity_guard": true,
+      "mcnemar_vs_baseline": {
+        "b_baseline_only_correct": 4,
+        "c_proposed_only_correct": 30,
+        "exact_p_value": 6.16e-06
+      }
+    }
+  },
+  "failure_handling": {
+    "n_trials_total": 24,
+    "n_fault_trials": 22,
+    "fault_detection_and_categorization_rate": {
+      "rate": 1.0,
+      "ci_low": 0.8513,
+      "ci_high": 1.0
+    },
+    "last_good_snapshot_retention_rate": {
+      "rate": 1.0,
+      "ci_low": 0.8513,
+      "ci_high": 1.0
+    },
+    "latency_ms": {
+      "min": 3.92,
+      "median": 4.6,
+      "max": 2051.14
+    }
+  }
+}
