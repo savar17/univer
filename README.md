@@ -10,14 +10,14 @@ Author: Sarvar ANVAROV (Study Agreement `26-1220`).
 
 ## Key Features (Strict Scope Alignment with RNU Annex I)
 
-- **Fergana University Coverage (3 Universities, 26 Verified Public Official Pages):**
-  - **Riga Nordic University (RNU) - Fergana Branch** (primary focus, default university): 12 monitored pages across `rnu.uz` and parent policy pages on `rnu.lv`.
-  - **Fergana State University (FerSU / FarDU):** 8 monitored pages on `fdu.uz`.
-  - **Fergana State Technical University (FSTU / FDTU):** 6 monitored pages across `fstu.uz`, `lms.fstu.uz`, and `raqamli.fstu.uz` (reflecting the 2025 reorganization of FerPI and TUIT Fergana branch).
+- **Fergana University Coverage (3 Universities, 30 Verified Public Official Pages):**
+  - **Riga Nordic University (RNU) - Fergana Branch** (primary focus, default university): 15 monitored pages across `rnu.uz` and parent policy pages on `rnu.lv`.
+  - **Fergana State University (FerSU / FarDU):** 8 monitored pages across `fdu.uz` and `unilibrary.uz/universities/28`.
+  - **Fergana State Technical University (FSTU / FDTU):** 7 monitored pages across `fstu.uz`, `lms.fstu.uz`, and `raqamli.fstu.uz` (reflecting the 2025 reorganization of FerPI and TUIT Fergana branch).
 - **10 Common Student Situations:** Structured Uzbek-language step-by-step guidance prioritizing the selected university's verified official instructions (with direct source URLs and verification dates) and clearly separating general recommendations (`Umumiy tavsiya`).
 - **Zero Generative AI at the Point of Use:** Deterministic knowledge base routing and Uzbek keyword filtering with no runtime LLM calls.
 - **Automated Monitoring & Pre-Publication Review Gating:** Python monitoring script (`src/univer_guide/`) extracts normalized main content, filters volatile HTML noise (clocks, counters, CSRF tokens, footers), protects factual entities (dates, phone numbers, emails, fees), logs failed checks, retains last-known-good snapshots during source failures, and flags affected instructions as `review_required` prior to publication.
-- **GitHub Pages + GitHub Actions Automation:** Static frontend (`web/`) deployed to GitHub Pages alongside scheduled weekly monitoring (`monitor.yml`) and continuous integration tests (`ci.yml`).
+- **GitHub Pages + GitHub Actions Automation:** Static frontend (`web/`, styled with the `rnu.uz` corporate institutional palette) deployed to GitHub Pages alongside nightly scheduled monitoring (`monitor.yml`, `0 22 * * *` UTC = 03:00 Fergana time), automatic Pages refresh via `workflow_run`, and continuous integration tests (`ci.yml`).
 
 ---
 
@@ -29,7 +29,7 @@ Author: Sarvar ANVAROV (Study Agreement `26-1220`).
 ├── data/
 │   ├── universities.json       # 3 Fergana universities with verified contacts
 │   ├── situations.json         # 10 common student situations (Uzbek + English)
-│   ├── sources.json            # 26 verified public official URLs + selectors
+│   ├── sources.json            # 30 verified public official URLs + selectors
 │   ├── instructions.json       # 22 official instructions + 10 general recommendations
 │   ├── snapshots/              # Last-known-good normalized page snapshots
 │   └── reports/                # latest_monitor_report.json, review_queue.json, history

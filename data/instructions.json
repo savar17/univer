@@ -7,14 +7,14 @@
     "title_uz": "RNU Farg'ona filialiga onlayn hujjat topshirish va qabul bosqichlari",
     "summary_uz": "Riga Nordic University Farg'ona filialida bakalavriat dasturlariga (Axborot tizimlari, Biznes boshqaruvi, Turizm, Psixologiya) qabul onlayn anketa va suhbat asosida amalga oshiriladi.",
     "steps_uz": [
-      "rnu.uz/programmes/ sahifasidan o'zingizga mos ta'lim yo'nalishini tanlang (masalan, Information Systems yoki Business Administration).",
-      "rnu.uz/admission-form/ sahifasida onlayn qabul anketasini to'ldiring va shaxsiy elektron pochta manzilingizni to'g'ri kiriting.",
+      "rnu.uz/programmes/bachelor-degree/ sahifasidan o'zingizga mos ta'lim yo'nalishini tanlang (masalan, Information Systems yoki Business Administration).",
+      "rnu.uz/admission/ sahifasidagi qabul talablari bilan tanishing va rnu.uz/admission/admission-form/ orqali onlayn qabul anketasini to'ldiring.",
       "Elektron pochtangizga kelgan tasdiqlash xatini tekshiring hamda talab qilingan hujjatlar nusxalarini tayyorlang.",
       "Ro'yxatdan o'tish to'lovini amalga oshiring va belgilangan vaqtda onlayn suhbatdan o'ting.",
       "Suhbat natijasi ijobiy chiqqach, o'qish shartnomasini imzolang, kontrakt to'lovini bajaring va rasmiy taklifnomani (enrollment confirmation) oling."
     ],
-    "source_ids": ["src_rnu_admission_form", "src_rnu_programmes", "src_rnu_about"],
-    "last_verified_at": "2026-12-14",
+    "source_ids": ["src_rnu_admission", "src_rnu_admission_form", "src_rnu_programmes", "src_rnu_accreditation"],
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -46,8 +46,8 @@
       "Farg'ona filialiga oid tezkor e'lonlar, akademik tadbirlar va o'zgarishlarni rnu.uz/news/ sahifasida kuzatib boring.",
       "Agar shaxsiy login yoki parol bilan kirishda muammo yuzaga kelsa, talaba shartnoma raqamingiz bilan Farg'ona filiali o'quv bo'limiga murojaat qiling."
     ],
-    "source_ids": ["src_rnu_lv_for_students", "src_rnu_news"],
-    "last_verified_at": "2026-12-14",
+    "source_ids": ["src_rnu_lv_for_students", "src_rnu_student_life", "src_rnu_news"],
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -146,8 +146,8 @@
       "Elektron pochta orqali rasmiy murojaat: info@rnu.uz.",
       "Riga bosh ofisi va filiallar haqidagi ma'lumotlarni rnu.uz/contacts/ va rnu.lv/en/branches/ sahifalaridan tekshiring."
     ],
-    "source_ids": ["src_rnu_contacts", "src_rnu_lv_branches", "src_rnu_home"],
-    "last_verified_at": "2026-12-14",
+    "source_ids": ["src_rnu_contacts", "src_rnu_uz_home", "src_rnu_lv_branches", "src_rnu_home"],
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -158,12 +158,12 @@
     "title_uz": "Farg'ona davlat universitetiga (FarDU) qabul va yo'nalishlar",
     "summary_uz": "FarDUda bakalavriat va magistratura yo'nalishlari hamda joriy yil qabul jarayoni rasmiy qabul sahifalarida e'lon qilinadi.",
     "steps_uz": [
-      "fdu.uz/uz/pages/qabul-2026 sahifasida joriy qabul kvotalari, muddatlar va e'lonlar bilan tanishing.",
-      "Ta'lim yo'nalishlarini bosqichga qarab fdu.uz/uz/pages/bakalavriat yoki fdu.uz/uz/pages/magistratura sahifalaridan tekshiring.",
-      "Davlat qabul platformasi orqali ro'yxatdan o'ting va zarur savollar bo'yicha FarDU call-markaziga (+998 73 244 44 10) bog'laning."
+      "fdu.uz/yangiliklar_yangilik_va_elonlar sahifasida joriy qabul e'lonlari va muddatlar bilan tanishing.",
+      "Ta'lim yo'nalishlarini bosqichga qarab fdu.uz/talabalar_bakalavriat yoki fdu.uz/talabalar_magistratura sahifalaridan tekshiring.",
+      "Davlat qabul platformasi (my.uzbmb.uz / my.edu.uz) orqali ro'yxatdan o'ting va zarur savollar bo'yicha FarDU call-markaziga (+998 73 244 44 10) bog'laning."
     ],
-    "source_ids": ["src_fdu_qabul", "src_fdu_bakalavriat", "src_fdu_magistratura"],
-    "last_verified_at": "2026-12-14",
+    "source_ids": ["src_fdu_news", "src_fdu_bakalavriat", "src_fdu_magistratura"],
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -174,12 +174,12 @@
     "title_uz": "FarDU to'lov-kontrakt rekvizitlari va moliya bo'limi",
     "summary_uz": "To'lov-kontrakt shartnomalari bo'yicha rasmiy bank rekvizitlari fdu.uz saytining Rekvizitlar sahifasida joylashtirilgan.",
     "steps_uz": [
-      "fdu.uz/uz/pages/rekvizitlar sahifasidan universitetning amaldagi rasmiy bank rekvizitlarini tekshiring.",
+      "fdu.uz/universitet_tuzilmasi_rekvizitlar sahifasidan universitetning amaldagi rasmiy bank rekvizitlarini tekshiring.",
       "Shartnomangizni fakultet dekanati yoki Oliy ta'lim vazirligining kontrakt tizimi / HEMIS shaxsiy kabinetingiz orqali oling.",
       "To'lovda talaba F.I.Sh., fakultet va shartnoma raqamini to'g'ri ko'rsating hamda chekni saqlab qo'ying."
     ],
     "source_ids": ["src_fdu_rekvizitlar"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -206,12 +206,12 @@
     "title_uz": "FarDU fakultet dekanatlari va rahbariyat orqali ma'lumotnoma olish",
     "summary_uz": "O'qish joyidan ma'lumotnoma va akademik hujjatlar HEMIS kabineti hamda tegishli fakultet dekanati orqali rasmiylashtiriladi.",
     "steps_uz": [
-      "fdu.uz/uz/pages/fakultetlar sahifasidan o'z fakultetingiz bo'limini aniqlang.",
-      "Elektron ma'lumotnoma mavjud bo'lsa HEMIS kabinetidan yuklab oling; muhrli asl nusxa kerak bo'lsa fakultet dekanatiga murojaat qiling.",
-      "Qo'shimcha ma'muriy murojaatlar uchun fdu.uz/uz/pages/universitet-rahbariyati sahifasidagi qabul jadvalidan foydalaning."
+      "fdu.uz/universitet_tuzilmasi_fakultetlar sahifasidan o'z fakultetingiz bo'limini aniqlang.",
+      "Elektron ma'lumotnoma mavjud bo'lsa HEMIS kabinetidan (student.fdu.uz) yuklab oling; muhrli asl nusxa kerak bo'lsa fakultet dekanatiga murojaat qiling.",
+      "Qo'shimcha ma'muriy murojaatlar uchun fdu.uz/universitet_tuzilmasi_universitet_rahbariyati sahifasidagi qabul jadvalidan foydalaning."
     ],
     "source_ids": ["src_fdu_fakultetlar", "src_fdu_rahbariyat"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -238,12 +238,12 @@
     "title_uz": "FarDU Unilibrary elektron kutubxonasi va ilmiy resurslar",
     "summary_uz": "FarDU talabalari o'quv adabiyotlari va bitiruv malakaviy ishi uchun manbalarni Unilibrary tizimi orqali topishi mumkin.",
     "steps_uz": [
-      "fdu.uz/uz/pages/unilibrary sahifasiga o'ting va elektron kutubxona bo'limini oching.",
+      "unilibrary.uz/universities/28 sahifasiga o'ting va FarDU elektron kutubxona katalogini oching.",
       "Fan, muallif yoki kalit so'z bo'yicha darsliklar va ilmiy maqolalarni qidiring.",
       "Bitiruv malakaviy ishi rasmiylashtirish talablarini kafedrangizdan oling va foydalanilgan barcha manbalarni adabiyotlar ro'yxatida aniq ko'rsating."
     ],
     "source_ids": ["src_fdu_unilibrary"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -257,10 +257,10 @@
       "Manzil: 150100, Farg'ona shahri, Murabbiylar ko'chasi, 19-uy.",
       "Call-markaz telefon raqamlari: +998 73 244 44 10, +998 73 244 44 87, +998 73 244 29 71.",
       "Rasmiy elektron pochta: fardu_info@umail.uz.",
-      "Rahbariyat va fakultetlar ro'yxatini fdu.uz/uz/pages/universitet-rahbariyati hamda fdu.uz/uz/pages/fakultetlar sahifalaridan tekshiring."
+      "Rahbariyat va fakultetlar ro'yxatini fdu.uz/universitet_tuzilmasi_universitet_rahbariyati hamda fdu.uz/universitet_tuzilmasi_fakultetlar sahifalaridan tekshiring."
     ],
     "source_ids": ["src_fdu_rahbariyat", "src_fdu_fakultetlar", "src_fdu_home"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -271,12 +271,12 @@
     "title_uz": "Farg'ona davlat texnika universitetiga (FDTU) qabul va bakalavr yo'nalishlari",
     "summary_uz": "FDTU muhandislik, energetika, arxitektura, axborot texnologiyalari va sun'iy intellekt yo'nalishlari bo'yicha mutaxassislar tayyorlaydi.",
     "steps_uz": [
-      "fstu.uz/uz/menu/bakalavr-bosqichi-yonalishlari sahifasida mavjud bakalavriat yo'nalishlari bilan tanishing.",
+      "fstu.uz/view-page/208 sahifasida mavjud bakalavriat yo'nalishlari bilan tanishing.",
       "Qabul muddatlari va davlat imtihon shartlari bo'yicha fstu.uz bosh sahifasidagi Qabul e'lonlarini tekshiring.",
       "Qo'shimcha ma'lumot uchun universitet qabul komissiyasiga (+998 73 241 12 06 yoki info@fstu.uz) murojaat qiling."
     ],
     "source_ids": ["src_fstu_bakalavr"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -304,11 +304,11 @@
     "summary_uz": "FDTU talabalari elektron ma'lumotnomalarni raqamli.fstu.uz orqali, rasmiy muhrli hujjatlarni esa tegishli fakultet dekanati orqali olishi mumkin.",
     "steps_uz": [
       "raqamli.fstu.uz shaxsiy kabinetingizdagi elektron hujjatlar bo'limini tekshiring.",
-      "fstu.uz/uz/menu/fakultetlar sahifasidan o'z fakultetingiz bo'limini aniqlang va dekanatga murojaat qiling.",
+      "fstu.uz/view-page/113 sahifasidan o'z fakultetingiz bo'limini aniqlang va dekanatga murojaat qiling.",
       "Pasport nusxasi va talabalik ma'lumotlaringizni tayyorlab boring."
     ],
     "source_ids": ["src_fstu_raqamli", "src_fstu_fakultetlar"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -319,12 +319,12 @@
     "title_uz": "FDTU talabalar turar joyiga (yotoqxona) elektron ariza topshirish",
     "summary_uz": "FDTU rasmiy veb-saytida talabalar turar joyi uchun interaktiv ariza berish xizmati yo'lga qo'yilgan.",
     "steps_uz": [
-      "fstu.uz bosh sahifasidagi Interaktiv xizmatlar bo'limidan Talabalar turar joyi uchun ariza berish xizmatini oching.",
-      "Talabalik ma'lumotlaringiz va aloqa raqamingizni to'g'ri to'ldirib arizani yuboring.",
+      "fstu.uz/view-page/102 (Yotoqxona) sahifasida talabalar turar joyiga joylashish talablari bilan tanishing.",
+      "Talabalik ma'lumotlaringiz va aloqa raqamingizni to'g'ri to'ldirib elektron arizani yuboring.",
       "Ariza holati va joylashish sanasini fakultet tyutori yoki +998 73 241 12 06 raqami orqali aniqlang."
     ],
-    "source_ids": ["src_fstu_home"],
-    "last_verified_at": "2026-12-14",
+    "source_ids": ["src_fstu_yotoqxona", "src_fstu_home"],
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -335,12 +335,12 @@
     "title_uz": "FDTU axborot-resurs markazi (kutubxona) xizmatlari",
     "summary_uz": "FDTU kutubxona xizmatlari va o'quv adabiyotlari haqidagi rasmiy ma'lumotlar fstu.uz/uz/menu/kutubxona sahifasida joylashgan.",
     "steps_uz": [
-      "fstu.uz/uz/menu/kutubxona sahifasidan kutubxonaga a'zo bo'lish va elektron katalogdan foydalanish tartibi bilan tanishing.",
+      "fstu.uz/view-page/108 sahifasidan kutubxonaga a'zo bo'lish va elektron katalogdan foydalanish tartibi bilan tanishing.",
       "Muhandislik, IT va ilmiy adabiyotlarni o'quv zali yoki elektron resurslar orqali oling.",
       "Bitiruv malakaviy ishi bo'yicha kafedra uslubiy ko'rsatmalarini ilmiy rahbaringizdan aniqlang."
     ],
     "source_ids": ["src_fstu_kutubxona"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {
@@ -354,10 +354,10 @@
       "Manzil: 150100, Farg'ona shahri, Farg'ona ko'chasi, 86-uy.",
       "Telefon raqamlari: +998 73 241 12 06 va +998 95 400 00 86.",
       "Rasmiy elektron pochta: info@fstu.uz.",
-      "Fakultetlar ro'yxati uchun fstu.uz/uz/menu/fakultetlar sahifasiga va umumiy ma'lumotlar uchun fstu.uz bosh sahifasiga o'ting."
+      "Fakultetlar ro'yxati uchun fstu.uz/view-page/113 sahifasiga va umumiy ma'lumotlar uchun fstu.uz bosh sahifasiga o'ting."
     ],
     "source_ids": ["src_fstu_home", "src_fstu_fakultetlar"],
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-15",
     "review_status": "verified"
   },
   {

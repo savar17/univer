@@ -3,7 +3,7 @@
 - **Execution Date:** `2026-12-14`
 - **Python Runtime:** `Python 3.14.6` (local verification); GitHub Actions CI configured with `Python 3.13` for mature `lxml` binary wheel availability.
 - **Automated Verification Suite (`tests/`):** `14 / 14` tests PASSED (`0.77 s`) via `python -m unittest discover -s tests -v`.
-- **Schema & Traceability Validator (`univer_guide.cli validate`):** `valid = true`, `0` errors (`3` Fergana universities, `10` situations, `26` verified official sources, `22` official instructions with `100.0%` source-reference completeness, `10` clearly labelled general recommendations).
+- **Schema & Traceability Validator (`univer_guide.cli validate`):** `valid = true`, `0` errors (`3` Fergana universities, `10` situations, `30` verified official sources, `22` official instructions with `100.0%` source-reference completeness, `10` clearly labelled general recommendations).
 
 ---
 
@@ -41,5 +41,9 @@
 
 ---
 
-## 4. Pending Live GitHub Actions Verification
-Live scheduled HTTP monitoring of the 26 `.uz` and `.lv` URLs (`monitor.yml`) and live GitHub Pages deployment (`deploy-pages.yml`) execute on GitHub Actions once deployed to `main`. Any live endpoint timeouts, redirects, or anti-bot responses observed in GitHub Actions logs will be appended here and analyzed in Chapter 4.
+## 4. Live GitHub Actions Monitoring Runs
+- **Run 1 (`2026-12-15T20:38:51Z`, commit `d0362f0`, initial 26-URL inventory):**
+  - `16 / 26` (`61.5%`) URLs returned HTTP `200 OK` and initialized verified baseline snapshots (`12 / 12` RNU `rnu.uz`+`rnu.lv` pages, `1 / 8` FerSU `fdu.uz/`, `3 / 6` FSTU `fstu.uz/`, `lms.fstu.uz/`, `raqamli.fstu.uz/`).
+  - Observed live latency on `rnu.uz` reached `15,433 ms` (`min = 481.8 ms`, `max = 15,433.1 ms` across healthy responses), validating the need to raise `monitor.yml` timeout from `20 s` to `30 s`.
+  - `10 / 26` URLs (`7` legacy `fdu.uz/uz/pages/...` paths and `3` legacy `fstu.uz/uz/menu/...` paths) returned HTTP `404 Not Found`. The pipeline logged all `10` failures accurately (`http_404`) and flagged affected instructions as `source_unavailable`.
+- **Remediation (`2026-12-15`):** Replaced all `10` outdated `404` URLs with live current navigation URLs extracted directly from `fdu.uz`, `fstu.uz`, and `rnu.uz` (expanding the corpus to `30` verified public pages: `15` RNU, `8` FerSU, `7` FSTU), raised timeout to `30 s`, and configured nightly execution (`0 22 * * *` UTC) with automatic GitHub Pages redeploy. Run 2 results will be appended after the next GitHub Actions execution.

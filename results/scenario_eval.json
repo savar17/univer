@@ -17,7 +17,7 @@
   "schema_metrics": {
     "universities_count": 3,
     "situations_count": 10,
-    "sources_count": 26,
+    "sources_count": 30,
     "instructions_total": 32,
     "official_instructions_count": 22,
     "official_traceable_count": 22,
@@ -35,7 +35,7 @@
       "expected_mode": "university_official",
       "actual_mode": "university_official",
       "primary_instruction_id": "inst_rnu_admission",
-      "sources_count": 3,
+      "sources_count": 4,
       "passed": true
     },
     {
@@ -59,7 +59,7 @@
       "expected_mode": "university_official",
       "actual_mode": "university_official",
       "primary_instruction_id": "inst_rnu_schedule",
-      "sources_count": 2,
+      "sources_count": 3,
       "passed": true
     },
     {
@@ -143,7 +143,7 @@
       "expected_mode": "university_official",
       "actual_mode": "university_official",
       "primary_instruction_id": "inst_rnu_contacts",
-      "sources_count": 3,
+      "sources_count": 4,
       "passed": true
     },
     {
@@ -335,7 +335,7 @@
       "expected_mode": "university_official",
       "actual_mode": "university_official",
       "primary_instruction_id": "inst_fstu_dormitory",
-      "sources_count": 1,
+      "sources_count": 2,
       "passed": true
     },
     {
@@ -455,7 +455,7 @@
       "expected_mode": "admission",
       "actual_mode": "admission",
       "primary_instruction_id": "inst_rnu_admission",
-      "sources_count": 3,
+      "sources_count": 4,
       "passed": true
     }
   ]

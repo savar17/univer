@@ -5,47 +5,83 @@
     "title": "RNU Uzbekistan Branch - Official Homepage",
     "source_url": "https://rnu.uz/",
     "source_type": "official_university_page",
-    "language": "uz/en",
+    "language": "en/uz",
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice", ".news-ticker"],
     "linked_situations": ["admission", "official_contacts"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
-    "source_id": "src_rnu_about",
+    "source_id": "src_rnu_uz_home",
     "university_id": "rnu_fergana",
-    "title": "RNU Uzbekistan Branch - About and Accreditation",
-    "source_url": "https://rnu.uz/about/",
+    "title": "RNU Uzbekistan Branch - Uzbek Language Portal",
+    "source_url": "https://rnu.uz/uz/",
     "source_type": "official_university_page",
-    "language": "uz/en",
+    "language": "uz",
+    "css_selector": "main, article, .entry-content, body",
+    "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
+    "linked_situations": ["admission", "official_contacts"],
+    "date_captured": "2026-12-15"
+  },
+  {
+    "source_id": "src_rnu_accreditation",
+    "university_id": "rnu_fergana",
+    "title": "RNU Uzbekistan Branch - International Accreditation",
+    "source_url": "https://rnu.uz/isma-uzbekistan/international-accreditation/",
+    "source_type": "official_university_page",
+    "language": "en",
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["admission", "certificates"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_programmes",
     "university_id": "rnu_fergana",
-    "title": "RNU Uzbekistan Branch - Study Programmes",
-    "source_url": "https://rnu.uz/programmes/",
+    "title": "RNU Uzbekistan Branch - Bachelor Degree Programmes",
+    "source_url": "https://rnu.uz/programmes/bachelor-degree/",
     "source_type": "official_university_page",
-    "language": "uz/en",
+    "language": "en/uz",
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["admission", "transfer_mobility"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
+  },
+  {
+    "source_id": "src_rnu_admission",
+    "university_id": "rnu_fergana",
+    "title": "RNU Uzbekistan Branch - Admission Information",
+    "source_url": "https://rnu.uz/admission/",
+    "source_type": "official_university_page",
+    "language": "en/uz",
+    "css_selector": "main, article, .entry-content, body",
+    "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
+    "linked_situations": ["admission"],
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_admission_form",
     "university_id": "rnu_fergana",
     "title": "RNU Uzbekistan Branch - Online Admission Form",
-    "source_url": "https://rnu.uz/admission-form/",
+    "source_url": "https://rnu.uz/admission/admission-form/",
     "source_type": "official_university_page",
-    "language": "uz/en",
+    "language": "en/uz",
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["admission"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
+  },
+  {
+    "source_id": "src_rnu_student_life",
+    "university_id": "rnu_fergana",
+    "title": "RNU Uzbekistan Branch - Student Life",
+    "source_url": "https://rnu.uz/student-life/",
+    "source_type": "official_university_page",
+    "language": "en/uz",
+    "css_selector": "main, article, .entry-content, body",
+    "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
+    "linked_situations": ["schedule_portal"],
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_contacts",
@@ -53,11 +89,11 @@
     "title": "RNU Uzbekistan Branch - Official Contacts",
     "source_url": "https://rnu.uz/contacts/",
     "source_type": "official_university_page",
-    "language": "uz/en",
+    "language": "en/uz",
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["official_contacts", "certificates", "tuition_contract"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_news",
@@ -65,11 +101,11 @@
     "title": "RNU Uzbekistan Branch - Official News and Announcements",
     "source_url": "https://rnu.uz/news/",
     "source_type": "official_university_page",
-    "language": "uz/en",
+    "language": "en/uz",
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["schedule_portal", "scholarships"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_lv_branches",
@@ -81,7 +117,7 @@
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["official_contacts", "certificates"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_lv_for_students",
@@ -93,7 +129,7 @@
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["schedule_portal", "exam_retakes", "certificates"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_lv_documents",
@@ -105,7 +141,7 @@
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["exam_retakes", "library_thesis"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_lv_library",
@@ -117,7 +153,7 @@
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["library_thesis"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_lv_tuition",
@@ -129,7 +165,7 @@
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["tuition_contract", "scholarships"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_rnu_lv_erasmus",
@@ -141,7 +177,7 @@
     "css_selector": "main, article, .entry-content, body",
     "strip_selectors": ["header", "footer", "nav", ".cookie-notice"],
     "linked_situations": ["transfer_mobility", "scholarships"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fdu_home",
@@ -153,139 +189,151 @@
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav", ".sidebar"],
     "linked_situations": ["schedule_portal", "dormitory", "official_contacts"],
-    "date_captured": "2026-12-14"
-  },
-  {
-    "source_id": "src_fdu_qabul",
-    "university_id": "fersu",
-    "title": "Fergana State University - Admissions (Qabul 2026)",
-    "source_url": "https://fdu.uz/uz/pages/qabul-2026",
-    "source_type": "official_university_page",
-    "language": "uz",
-    "css_selector": "main, .content, article, body",
-    "strip_selectors": ["header", "footer", "nav", ".sidebar"],
-    "linked_situations": ["admission"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fdu_bakalavriat",
     "university_id": "fersu",
     "title": "Fergana State University - Bachelor Programmes",
-    "source_url": "https://fdu.uz/uz/pages/bakalavriat",
+    "source_url": "https://fdu.uz/talabalar_bakalavriat",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav", ".sidebar"],
     "linked_situations": ["admission", "schedule_portal"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fdu_magistratura",
     "university_id": "fersu",
     "title": "Fergana State University - Master Programmes",
-    "source_url": "https://fdu.uz/uz/pages/magistratura",
+    "source_url": "https://fdu.uz/talabalar_magistratura",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav", ".sidebar"],
     "linked_situations": ["admission"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fdu_fakultetlar",
     "university_id": "fersu",
     "title": "Fergana State University - Faculties Directory",
-    "source_url": "https://fdu.uz/uz/pages/fakultetlar",
+    "source_url": "https://fdu.uz/universitet_tuzilmasi_fakultetlar",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav", ".sidebar"],
     "linked_situations": ["certificates", "official_contacts"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fdu_unilibrary",
     "university_id": "fersu",
-    "title": "Fergana State University - Unilibrary Resources",
-    "source_url": "https://fdu.uz/uz/pages/unilibrary",
-    "source_type": "official_university_page",
+    "title": "Fergana State University - Unilibrary Catalog",
+    "source_url": "https://unilibrary.uz/universities/28",
+    "source_type": "official_portal_entry",
     "language": "uz",
     "css_selector": "main, .content, article, body",
-    "strip_selectors": ["header", "footer", "nav", ".sidebar"],
+    "strip_selectors": ["header", "footer", "nav"],
     "linked_situations": ["library_thesis"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fdu_rahbariyat",
     "university_id": "fersu",
     "title": "Fergana State University - Administration and Contacts",
-    "source_url": "https://fdu.uz/uz/pages/universitet-rahbariyati",
+    "source_url": "https://fdu.uz/universitet_tuzilmasi_universitet_rahbariyati",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav", ".sidebar"],
     "linked_situations": ["official_contacts", "certificates"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fdu_rekvizitlar",
     "university_id": "fersu",
     "title": "Fergana State University - Official Bank Requisites",
-    "source_url": "https://fdu.uz/uz/pages/rekvizitlar",
+    "source_url": "https://fdu.uz/universitet_tuzilmasi_rekvizitlar",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav", ".sidebar"],
     "linked_situations": ["tuition_contract"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
+  },
+  {
+    "source_id": "src_fdu_news",
+    "university_id": "fersu",
+    "title": "Fergana State University - Official News and Announcements",
+    "source_url": "https://fdu.uz/yangiliklar_yangilik_va_elonlar",
+    "source_type": "official_university_page",
+    "language": "uz",
+    "css_selector": "main, .content, article, body",
+    "strip_selectors": ["header", "footer", "nav", ".sidebar"],
+    "linked_situations": ["admission", "dormitory"],
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fstu_home",
     "university_id": "fstu",
-    "title": "Fergana State Technical University - Official Homepage and Student Services",
+    "title": "Fergana State Technical University - Official Homepage",
     "source_url": "https://fstu.uz/",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav", ".ticker"],
-    "linked_situations": ["dormitory", "official_contacts", "tuition_contract"],
-    "date_captured": "2026-12-14"
+    "linked_situations": ["official_contacts", "tuition_contract"],
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fstu_bakalavr",
     "university_id": "fstu",
     "title": "Fergana State Technical University - Bachelor Programmes",
-    "source_url": "https://fstu.uz/uz/menu/bakalavr-bosqichi-yonalishlari",
+    "source_url": "https://fstu.uz/view-page/208",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav"],
     "linked_situations": ["admission"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fstu_fakultetlar",
     "university_id": "fstu",
     "title": "Fergana State Technical University - Faculties",
-    "source_url": "https://fstu.uz/uz/menu/fakultetlar",
+    "source_url": "https://fstu.uz/view-page/113",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav"],
     "linked_situations": ["certificates", "official_contacts"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fstu_kutubxona",
     "university_id": "fstu",
     "title": "Fergana State Technical University - Library Services",
-    "source_url": "https://fstu.uz/uz/menu/kutubxona",
+    "source_url": "https://fstu.uz/view-page/108",
     "source_type": "official_university_page",
     "language": "uz",
     "css_selector": "main, .content, article, body",
     "strip_selectors": ["header", "footer", "nav"],
     "linked_situations": ["library_thesis"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
+  },
+  {
+    "source_id": "src_fstu_yotoqxona",
+    "university_id": "fstu",
+    "title": "Fergana State Technical University - Student Dormitory",
+    "source_url": "https://fstu.uz/view-page/102",
+    "source_type": "official_university_page",
+    "language": "uz",
+    "css_selector": "main, .content, article, body",
+    "strip_selectors": ["header", "footer", "nav"],
+    "linked_situations": ["dormitory"],
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fstu_lms",
@@ -297,7 +345,7 @@
     "css_selector": "main, .login-box, body",
     "strip_selectors": ["script", "style"],
     "linked_situations": ["schedule_portal"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   },
   {
     "source_id": "src_fstu_raqamli",
@@ -309,6 +357,6 @@
     "css_selector": "main, .login-box, body",
     "strip_selectors": ["script", "style"],
     "linked_situations": ["schedule_portal", "certificates"],
-    "date_captured": "2026-12-14"
+    "date_captured": "2026-12-15"
   }
 ]
