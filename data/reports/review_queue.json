@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T22:30:48Z",
-  "pending_count": 1,
+  "updated_at": "2026-12-17T22:30:58Z",
+  "pending_count": 2,
   "items": [
     {
       "source_id": "src_rnu_programmes",
       "university_id": "rnu_fergana",
       "source_url": "https://rnu.uz/programmes/bachelor-degree/",
-      "detected_at": "2026-12-16T22:30:48Z",
+      "detected_at": "2026-12-17T22:30:58Z",
       "reason": "substantive_text_changed",
       "changed_tokens": 97,
       "similarity_ratio": 0.6347,
@@ -15,6 +15,31 @@
       "affected_instructions": [
         "inst_rnu_admission",
         "inst_rnu_mobility"
+      ],
+      "action_required": "Review official source change and approve updated instruction before publishing."
+    },
+    {
+      "source_id": "src_fstu_home",
+      "university_id": "fstu",
+      "source_url": "https://fstu.uz/",
+      "detected_at": "2026-12-17T22:30:58Z",
+      "reason": "factual_entity_changed",
+      "changed_tokens": 60,
+      "similarity_ratio": 0.9259,
+      "entity_changes": {
+        "dates": {
+          "added": [
+            "17-12-2026"
+          ],
+          "removed": [
+            "08-10-2026"
+          ]
+        }
+      },
+      "diff_preview": "--- previous_verified\n+++ fetched_candidate\n@@ -30,2 +30,6 @@\n Yangiliklar va tadbirlar\n+Farg‘ona davlat texnika universitetida yangi ilmiy laboratoriyalar va ta’lim markazlari faoliyati yo‘lga qo‘yildi\n+17-12-2026\n+Universitetda taşkil etilgan zamonaviy ilmiy laboratoriyalar, kasbiy ta’lim markazlari va ma’rifiy ...\n+Batafsil\n BAYRAM TABRIGI\n@@ -50,7 +54,2 @@\n Uchrashuvda 30 ga yaqin taklif va istiqbolli loyiha va muammo muhokama qilinib, ularning har biri yuzasidan fikr ...\n-Batafsil\n-UNIVERSITETDA XALQARO EKSPERTLAR ISHTIROKIDAGI VILOYAT TURIZM SALOHIYATINI OSHIRISH YUZASIDAN UCHRASHUV\n-08-10-2026\n-Joriy yilning 8 oktyabr kuni Germaniya Federativ Respublikasining\n-SES (Senior expert sevice - xalqaro faoliyat ...",
+      "affected_instructions": [
+        "inst_fstu_dormitory",
+        "inst_fstu_contacts"
       ],
       "action_required": "Review official source change and approve updated instruction before publishing."
     }
