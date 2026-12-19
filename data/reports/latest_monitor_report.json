@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T22:29:37Z",
+  "checked_at": "2026-12-19T22:26:43Z",
   "run_mode": "live_http",
   "detector_config": {
     "min_changed_tokens": 3,
@@ -28,14 +28,14 @@
       "source_url": "https://rnu.uz/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 4182.67,
+      "latency_ms": 4704.44,
       "reason": "below_change_threshold",
-      "changed_tokens": 2,
-      "similarity_ratio": 0.9979,
+      "changed_tokens": 1,
+      "similarity_ratio": 0.9986,
       "affected_instructions": [
         "inst_rnu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_uz_home",
@@ -43,14 +43,14 @@
       "source_url": "https://rnu.uz/uz/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 3811.77,
+      "latency_ms": 3722.05,
       "reason": "below_change_threshold",
-      "changed_tokens": 2,
-      "similarity_ratio": 0.9977,
+      "changed_tokens": 1,
+      "similarity_ratio": 0.9985,
       "affected_instructions": [
         "inst_rnu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_accreditation",
@@ -58,14 +58,14 @@
       "source_url": "https://rnu.uz/isma-uzbekistan/international-accreditation/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 3057.89,
+      "latency_ms": 2660.67,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_rnu_admission"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_programmes",
@@ -73,7 +73,7 @@
       "source_url": "https://rnu.uz/programmes/bachelor-degree/",
       "status": "changed_flagged",
       "http_status": 200,
-      "latency_ms": 2927.24,
+      "latency_ms": 2593.51,
       "reason": "substantive_text_changed",
       "changed_tokens": 97,
       "similarity_ratio": 0.6347,
@@ -81,7 +81,7 @@
         "inst_rnu_admission",
         "inst_rnu_mobility"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_admission",
@@ -89,14 +89,14 @@
       "source_url": "https://rnu.uz/admission/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 3546.3,
+      "latency_ms": 3206.36,
       "reason": "below_change_threshold",
       "changed_tokens": 1,
       "similarity_ratio": 0.9947,
       "affected_instructions": [
         "inst_rnu_admission"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_admission_form",
@@ -104,14 +104,14 @@
       "source_url": "https://rnu.uz/admission/admission-form/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 2924.75,
+      "latency_ms": 3492.48,
       "reason": "below_change_threshold",
       "changed_tokens": 1,
       "similarity_ratio": 0.9947,
       "affected_instructions": [
         "inst_rnu_admission"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_student_life",
@@ -119,14 +119,14 @@
       "source_url": "https://rnu.uz/student-life/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 3323.9,
+      "latency_ms": 3413.58,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_rnu_schedule"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_contacts",
@@ -134,7 +134,7 @@
       "source_url": "https://rnu.uz/contacts/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 5929.59,
+      "latency_ms": 2595.92,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -143,7 +143,7 @@
         "inst_rnu_certificates",
         "inst_rnu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_news",
@@ -151,7 +151,7 @@
       "source_url": "https://rnu.uz/news/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 15274.64,
+      "latency_ms": 2887.43,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -159,7 +159,7 @@
         "inst_rnu_schedule",
         "inst_rnu_scholarships"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_lv_branches",
@@ -167,7 +167,7 @@
       "source_url": "https://rnu.lv/en/branches/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 1872.45,
+      "latency_ms": 4218.05,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -175,7 +175,7 @@
         "inst_rnu_certificates",
         "inst_rnu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_lv_for_students",
@@ -183,7 +183,7 @@
       "source_url": "https://rnu.lv/en/for-students/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 373.07,
+      "latency_ms": 323.77,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -192,7 +192,7 @@
         "inst_rnu_certificates",
         "inst_rnu_exams"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_lv_documents",
@@ -200,7 +200,7 @@
       "source_url": "https://rnu.lv/en/documents/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 1510.12,
+      "latency_ms": 1183.01,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -208,7 +208,7 @@
         "inst_rnu_exams",
         "inst_rnu_library"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_lv_library",
@@ -216,14 +216,14 @@
       "source_url": "https://rnu.lv/en/library/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 1355.56,
+      "latency_ms": 3231.56,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_rnu_library"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_lv_tuition",
@@ -231,7 +231,7 @@
       "source_url": "https://rnu.lv/en/admission/tuition-fees/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 2596.95,
+      "latency_ms": 320.25,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -239,7 +239,7 @@
         "inst_rnu_tuition",
         "inst_rnu_scholarships"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_rnu_lv_erasmus",
@@ -247,7 +247,7 @@
       "source_url": "https://rnu.lv/en/erasmus/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 379.1,
+      "latency_ms": 313.64,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -255,7 +255,7 @@
         "inst_rnu_mobility",
         "inst_rnu_scholarships"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_home",
@@ -263,7 +263,7 @@
       "source_url": "https://fdu.uz/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 2847.32,
+      "latency_ms": 2769.23,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -272,7 +272,7 @@
         "inst_fersu_dormitory",
         "inst_fersu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_bakalavriat",
@@ -280,7 +280,7 @@
       "source_url": "https://fdu.uz/talabalar_bakalavriat",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 704.06,
+      "latency_ms": 631.33,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -288,7 +288,7 @@
         "inst_fersu_admission",
         "inst_fersu_schedule"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_magistratura",
@@ -296,14 +296,14 @@
       "source_url": "https://fdu.uz/talabalar_magistratura",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 365.24,
+      "latency_ms": 332.79,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_fersu_admission"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_fakultetlar",
@@ -311,7 +311,7 @@
       "source_url": "https://fdu.uz/universitet_tuzilmasi_fakultetlar",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 336.64,
+      "latency_ms": 307.08,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -319,7 +319,7 @@
         "inst_fersu_certificates",
         "inst_fersu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_unilibrary",
@@ -329,12 +329,12 @@
       "http_status": 200,
       "error_type": "empty_extracted_text",
       "error_message": "No readable text remained after HTML extraction",
-      "latency_ms": 936.55,
+      "latency_ms": 839.78,
       "last_good_snapshot_retained": false,
       "affected_instructions": [
         "inst_fersu_library"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_rahbariyat",
@@ -342,7 +342,7 @@
       "source_url": "https://fdu.uz/universitet_tuzilmasi_universitet_rahbariyati",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 545.16,
+      "latency_ms": 479.84,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -350,7 +350,7 @@
         "inst_fersu_certificates",
         "inst_fersu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_rekvizitlar",
@@ -358,14 +358,14 @@
       "source_url": "https://fdu.uz/universitet_tuzilmasi_rekvizitlar",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 352.63,
+      "latency_ms": 309.76,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_fersu_tuition"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fdu_news",
@@ -375,12 +375,12 @@
       "http_status": 200,
       "error_type": "oversized_content",
       "error_message": "Response exceeded 2097152 bytes",
-      "latency_ms": 7124.85,
+      "latency_ms": 2892.08,
       "last_good_snapshot_retained": false,
       "affected_instructions": [
         "inst_fersu_admission"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fstu_home",
@@ -388,7 +388,7 @@
       "source_url": "https://fstu.uz/",
       "status": "changed_flagged",
       "http_status": 200,
-      "latency_ms": 1379.33,
+      "latency_ms": 1308.07,
       "reason": "factual_entity_changed",
       "changed_tokens": 60,
       "similarity_ratio": 0.9259,
@@ -396,7 +396,7 @@
         "inst_fstu_dormitory",
         "inst_fstu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fstu_bakalavr",
@@ -404,14 +404,14 @@
       "source_url": "https://fstu.uz/view-page/208",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 361.11,
+      "latency_ms": 345.34,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_fstu_admission"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fstu_fakultetlar",
@@ -419,7 +419,7 @@
       "source_url": "https://fstu.uz/view-page/113",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 352.17,
+      "latency_ms": 338.25,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -427,7 +427,7 @@
         "inst_fstu_certificates",
         "inst_fstu_contacts"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fstu_kutubxona",
@@ -435,14 +435,14 @@
       "source_url": "https://fstu.uz/view-page/108",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 372.6,
+      "latency_ms": 351.33,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_fstu_library"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fstu_yotoqxona",
@@ -450,14 +450,14 @@
       "source_url": "https://fstu.uz/view-page/102",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 361.07,
+      "latency_ms": 348.16,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_fstu_dormitory"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fstu_lms",
@@ -465,14 +465,14 @@
       "source_url": "https://lms.fstu.uz/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 1604.14,
+      "latency_ms": 1510.8,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
       "affected_instructions": [
         "inst_fstu_schedule"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     },
     {
       "source_id": "src_fstu_raqamli",
@@ -480,7 +480,7 @@
       "source_url": "https://raqamli.fstu.uz/",
       "status": "unchanged",
       "http_status": 200,
-      "latency_ms": 2067.51,
+      "latency_ms": 1524.46,
       "reason": "normalized_hash_identical",
       "changed_tokens": 0,
       "similarity_ratio": 1.0,
@@ -488,7 +488,7 @@
         "inst_fstu_schedule",
         "inst_fstu_certificates"
       ],
-      "checked_at": "2026-12-18T22:29:37Z"
+      "checked_at": "2026-12-19T22:26:43Z"
     }
   ]
 }
