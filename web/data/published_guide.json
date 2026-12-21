@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:41:59Z",
+  "generated_at": "2026-12-21T22:37:59Z",
   "validation_metrics": {
     "universities_count": 3,
     "situations_count": 10,
@@ -13,13 +13,13 @@
   },
   "monitor_summary": {
     "total_checked": 30,
-    "unchanged": 26,
+    "unchanged": 24,
     "baseline_initialized": 0,
-    "changed_flagged": 2,
+    "changed_flagged": 4,
     "failed": 2,
     "last_good_retained_on_failure": 0
   },
-  "monitor_checked_at": "2026-12-20T22:41:08Z",
+  "monitor_checked_at": "2026-12-21T22:36:58Z",
   "monitor_run_mode": "live_http",
   "universities": [
     {
@@ -1191,7 +1191,7 @@
         "src_fstu_lms"
       ],
       "last_verified_at": "2026-12-14",
-      "review_status": "verified"
+      "review_status": "review_required"
     },
     {
       "instruction_id": "inst_fstu_certificates",
@@ -1210,7 +1210,7 @@
         "src_fstu_fakultetlar"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "verified"
+      "review_status": "review_required"
     },
     {
       "instruction_id": "inst_fstu_dormitory",
@@ -1247,7 +1247,7 @@
         "src_fstu_kutubxona"
       ],
       "last_verified_at": "2026-12-15",
-      "review_status": "verified"
+      "review_status": "review_required"
     },
     {
       "instruction_id": "inst_fstu_contacts",

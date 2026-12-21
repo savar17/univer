@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T22:41:08Z",
-  "pending_count": 2,
+  "updated_at": "2026-12-21T22:36:58Z",
+  "pending_count": 4,
   "items": [
     {
       "source_id": "src_rnu_programmes",
       "university_id": "rnu_fergana",
       "source_url": "https://rnu.uz/programmes/bachelor-degree/",
-      "detected_at": "2026-12-20T22:41:08Z",
+      "detected_at": "2026-12-21T22:36:58Z",
       "reason": "substantive_text_changed",
       "changed_tokens": 97,
       "similarity_ratio": 0.6347,
@@ -22,7 +22,7 @@
       "source_id": "src_fstu_home",
       "university_id": "fstu",
       "source_url": "https://fstu.uz/",
-      "detected_at": "2026-12-20T22:41:08Z",
+      "detected_at": "2026-12-21T22:36:58Z",
       "reason": "factual_entity_changed",
       "changed_tokens": 60,
       "similarity_ratio": 0.9259,
@@ -40,6 +40,37 @@
       "affected_instructions": [
         "inst_fstu_dormitory",
         "inst_fstu_contacts"
+      ],
+      "action_required": "Review official source change and approve updated instruction before publishing."
+    },
+    {
+      "source_id": "src_fstu_kutubxona",
+      "university_id": "fstu",
+      "source_url": "https://fstu.uz/view-page/108",
+      "detected_at": "2026-12-21T22:36:58Z",
+      "reason": "substantive_text_changed",
+      "changed_tokens": 15,
+      "similarity_ratio": 0.9939,
+      "entity_changes": {},
+      "diff_preview": "--- previous_verified\n+++ fetched_candidate\n@@ -31,2 +31,3 @@\n hududida tashkil etilgan “Renessans Hall” nomli ochiq kutubxonada olib bormoqda.\n+Taʼlim muassasalarida huquqiy taʼlim va tarbiyani ilgʻor pedagogik yondashuvlar asosida tashkil etish\n Axborot-resurs markazi direktor o’rinbosari : Sh.B.Artikova",
+      "affected_instructions": [
+        "inst_fstu_library"
+      ],
+      "action_required": "Review official source change and approve updated instruction before publishing."
+    },
+    {
+      "source_id": "src_fstu_raqamli",
+      "university_id": "fstu",
+      "source_url": "https://raqamli.fstu.uz/",
+      "detected_at": "2026-12-21T22:36:58Z",
+      "reason": "substantive_text_changed",
+      "changed_tokens": 16,
+      "similarity_ratio": 0.6415,
+      "entity_changes": {},
+      "diff_preview": "--- previous_verified\n+++ fetched_candidate\n@@ -1,2 +1,2 @@\n-FARG'ONA DAVLAT TEXNIKA UNIVERSITETI\n+FARĞONA DAVLAT TEXNIKA UNIVERSITETI\n Raqamli universitet platformasi\n@@ -4,5 +4,6 @@\n Parol\n-Kirish\n+Kiriş\n yoki\n-Face ID orqali kirish\n+Face ID orqali kiriş\n+Face ID ni tanlasangiz, kamera oçiladi va yuzingiz serverda tekşiriladi.\n yoki",
+      "affected_instructions": [
+        "inst_fstu_schedule",
+        "inst_fstu_certificates"
       ],
       "action_required": "Review official source change and approve updated instruction before publishing."
     }
