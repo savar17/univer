@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T22:36:07Z",
-  "pending_count": 4,
+  "updated_at": "2026-12-29T22:31:40Z",
+  "pending_count": 5,
   "items": [
     {
       "source_id": "src_rnu_programmes",
       "university_id": "rnu_fergana",
       "source_url": "https://rnu.uz/programmes/bachelor-degree/",
-      "detected_at": "2026-12-28T22:36:07Z",
+      "detected_at": "2026-12-29T22:31:40Z",
       "reason": "substantive_text_changed",
       "changed_tokens": 97,
       "similarity_ratio": 0.6347,
@@ -19,10 +19,26 @@
       "action_required": "Review official source change and approve updated instruction before publishing."
     },
     {
+      "source_id": "src_rnu_lv_documents",
+      "university_id": "rnu_fergana",
+      "source_url": "https://rnu.lv/en/documents/",
+      "detected_at": "2026-12-29T22:31:40Z",
+      "reason": "substantive_text_changed",
+      "changed_tokens": 343,
+      "similarity_ratio": 0.23,
+      "entity_changes": {},
+      "diff_preview": "--- previous_verified\n+++ fetched_candidate\n@@ -8,24 +8,32 @@\n Documents\n-This section contains documents and official accreditation certificates. They provide clear information about the operations of the Riga Nordic University and its compliance with international quality standards.\n-RNU Constitution\n-RNU Accreditation\n-RNU Development Strategy 2027 – 2037 – 2037. .\n-RNU Human Resources Development Strategy 2024-2030 .\n-RNU Internationalisation Strategy 2022 – 2027 – 2027. .\n-RNU Fergana Branch (Uzbekistan) Development Strategy 2019-2029 – 2029. .\n-RNU Quality Assurance Policy\n-RNU Regulations on Scientific Institute\n-RZA Open Science and Research Data Accessibility Plan\n-RNU Regulations on the Scientific Council of RNU Scientific Institute\n-RNU Internal Regulations for Students",
+      "affected_instructions": [
+        "inst_rnu_exams",
+        "inst_rnu_library"
+      ],
+      "action_required": "Review official source change and approve updated instruction before publishing."
+    },
+    {
       "source_id": "src_fstu_home",
       "university_id": "fstu",
       "source_url": "https://fstu.uz/",
-      "detected_at": "2026-12-28T22:36:07Z",
+      "detected_at": "2026-12-29T22:31:40Z",
       "reason": "factual_entity_changed",
       "changed_tokens": 60,
       "similarity_ratio": 0.9259,
@@ -47,7 +63,7 @@
       "source_id": "src_fstu_kutubxona",
       "university_id": "fstu",
       "source_url": "https://fstu.uz/view-page/108",
-      "detected_at": "2026-12-28T22:36:07Z",
+      "detected_at": "2026-12-29T22:31:40Z",
       "reason": "substantive_text_changed",
       "changed_tokens": 15,
       "similarity_ratio": 0.9939,
@@ -62,7 +78,7 @@
       "source_id": "src_fstu_raqamli",
       "university_id": "fstu",
       "source_url": "https://raqamli.fstu.uz/",
-      "detected_at": "2026-12-28T22:36:07Z",
+      "detected_at": "2026-12-29T22:31:40Z",
       "reason": "substantive_text_changed",
       "changed_tokens": 16,
       "similarity_ratio": 0.6415,
